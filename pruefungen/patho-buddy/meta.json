@@ -4,7 +4,7 @@
   "kurz": "PATHO-BUDDY",
   "datum": "2026-11-30",
   "aktiv": true,
-  "form": "Offene Fragen aus den Buddy-Bögen (Fragenkatalog + WS24), Antworten zusammengeführt und mit dem Skript geprüft",
+  "form": "Ankreuzfragen (Single Choice) aus den Buddy-Bögen (Fragenkatalog + WS24), mehrteilige Fragen offen; Antworten zusammengeführt und mit dem Skript geprüft",
   "kapitel": [
     {
       "nr": "1",
