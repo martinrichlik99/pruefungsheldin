@@ -82,6 +82,7 @@
   /* Zahlen */
   .zahlen { display: flex; gap: 14px; padding-left: 16px; border-left: 1px solid var(--linie); }
   .zahl b { display: block; font-size: 26px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+  .zahl em { display: block; font-style: normal; font-size: 11px; font-weight: 700; color: var(--mint-text); margin-top: 2px; }
   .zahl span { font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--leise); white-space: nowrap; }
 
   /* Kapitel */
@@ -170,7 +171,9 @@
   #sim-dialog .quelle { max-width: 300px; margin: -6px auto 16px; }
   .unten-links { display: flex; gap: 14px; flex-wrap: wrap; }
 
-  .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #1f3b31; color: #eafff5; padding: 12px 22px; border-radius: 999px; font-weight: 600; display: none; z-index: 5; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+  #update { position: fixed; inset: 0 0 auto; z-index: 50; display: flex; justify-content: center; align-items: center; gap: 12px; background: var(--himbeer); color: #fff; font-weight: 600; padding: calc(10px + env(safe-area-inset-top)) 12px 10px; }
+#update button { font: inherit; color: var(--himbeer-dunkel); background: #fff; border: 0; border-radius: 10px; padding: 6px 14px; cursor: pointer; }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #1f3b31; color: #eafff5; padding: 12px 22px; border-radius: 999px; font-weight: 600; display: none; z-index: 5; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
 
   @media (max-width: 1060px) { .kapitel-raster { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
   @media (max-width: 820px) {
@@ -252,7 +255,7 @@
         <div class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="none" stroke="#f1e8e2" stroke-width="10"/><circle id="ring-bogen" cx="50" cy="50" r="42" fill="none" stroke="#c8325a" stroke-width="10" stroke-linecap="round" stroke-dasharray="264" stroke-dashoffset="264"/></svg><b id="ring-zahl">0%</b></div>
         <div><strong>sicher im Stoff</strong><span id="ring-text">0 von 0 Fragen</span><em class="plus" id="ring-plus" style="font-style:normal">+0 % heute</em></div>
         <div class="zahlen">
-          <div class="zahl" title="3× hintereinander gewusst"><b id="z-gemeistert" style="color:var(--mint-text)">0</b><span>Gemeistert</span></div>
+          <div class="zahl" title="3× hintereinander gewusst"><b id="z-gemeistert" style="color:var(--mint-text)">0</b><span>Gemeistert</span><em id="z-gemeistert-plus" hidden></em></div>
           <div class="zahl" title="heute fällig"><b id="z-wiederholen" style="color:var(--himbeer-dunkel)">0</b><span>Wiederholen</span></div>
           <div class="zahl"><b id="z-offen">0</b><span>Offen</span></div>
         </div>
@@ -436,9 +439,11 @@
     return null;
   }
 
+  function punkte(s) { return s ? Math.min(s.stufe, GEMEISTERT) / GEMEISTERT : 0; }
+
   function prozent(liste) {
     if (liste.length === 0) { return 0; }
-    return Math.round(liste.filter(istGemeistert).length / liste.length * 100);
+    return Math.round(liste.reduce(function (sum, f) { return sum + punkte(status(f)); }, 0) / liste.length * 100);
   }
 
   // ---------- Startseite ----------
@@ -478,7 +483,9 @@
 
   function zeichneStart() {
     var sicher = prozent(fragen);
-    if (stand.verlauf.tag !== tag()) { stand.verlauf = { tag: tag(), start: sicher }; speichere(); }
+    var gemeistert = fragen.filter(istGemeistert).length;
+    if (stand.verlauf.tag !== tag()) { stand.verlauf = { tag: tag(), start: sicher, gemeistert: gemeistert }; speichere(); }
+    if (stand.verlauf.gemeistert === undefined) { stand.verlauf.gemeistert = gemeistert; speichere(); }
 
     document.getElementById("countdown").textContent = "⏱ " + countdownText(meta);
     document.getElementById("pruefung-titel").textContent = meta.titel + (meta.datum ? " · " + datumText(meta) : "");
@@ -499,14 +506,18 @@
 
     zeichneKopf();
 
-    var gemeistert = fragen.filter(istGemeistert).length;
+    var aufDemWeg = fragen.filter(function (f) { var s = status(f); return !!s && s.stufe > 0 && s.stufe < GEMEISTERT; }).length;
     document.getElementById("ring-zahl").textContent = sicher + "%";
     document.getElementById("ring-bogen").setAttribute("stroke-dashoffset", String(264 - 264 * sicher / 100));
-    document.getElementById("ring-text").textContent = gemeistert + " von " + fragen.length + " Fragen";
+    document.getElementById("ring-text").textContent = gemeistert + " gemeistert · " + aufDemWeg + " auf gutem Weg";
     var plus = sicher - stand.verlauf.start;
     document.getElementById("ring-plus").textContent = (plus >= 0 ? "+" : "") + plus + " % heute";
 
     document.getElementById("z-gemeistert").textContent = gemeistert;
+    var neuGemeistert = gemeistert - stand.verlauf.gemeistert;
+    var gemeistertPlus = document.getElementById("z-gemeistert-plus");
+    gemeistertPlus.hidden = neuGemeistert <= 0;
+    gemeistertPlus.textContent = "+" + neuGemeistert + " heute";
     document.getElementById("z-wiederholen").textContent = fragen.filter(istFaellig).length;
     document.getElementById("z-offen").textContent = fragen.filter(istOffen).length;
 
@@ -805,8 +816,8 @@
 
   function themaKarte(id, p) {
     var s = lade(id).fragen;
-    var gemeistert = p.fragen.filter(function (f) { return s[f.id] && s[f.id].stufe >= GEMEISTERT; }).length;
-    var pz = p.fragen.length ? Math.round(gemeistert / p.fragen.length * 100) : 0;
+    var summe = p.fragen.reduce(function (sum, f) { return sum + punkte(s[f.id]); }, 0);
+    var pz = p.fragen.length ? Math.round(summe / p.fragen.length * 100) : 0;
     var gut = pz >= 60;
     return '<a class="thema" href="#' + esc(id) + '"><span class="thema-kurz">' + esc(p.meta.kurz) + '</span>' +
       '<h3>' + esc(p.meta.titel) + '</h3>' +
@@ -826,12 +837,12 @@
   }
 
   function ordnerKarte(id, pakete) {
-    var o = ORDNER[id], gesamt = 0, gemeistert = 0;
+    var o = ORDNER[id], gesamt = 0, summe = 0;
     blaetter(id).forEach(function (b) {
       var s = lade(b).fragen;
-      pakete[b].fragen.forEach(function (f) { gesamt++; if (s[f.id] && s[f.id].stufe >= GEMEISTERT) { gemeistert++; } });
+      pakete[b].fragen.forEach(function (f) { gesamt++; summe += punkte(s[f.id]); });
     });
-    var pz = gesamt ? Math.round(gemeistert / gesamt * 100) : 0;
+    var pz = gesamt ? Math.round(summe / gesamt * 100) : 0;
     var gut = pz >= 60;
     return '<a class="thema" href="#' + esc(id) + '"><span class="thema-kurz">📁 ' + esc(o.kurz) + '</span>' +
       '<h3>' + esc(o.titel) + '</h3>' +
@@ -881,6 +892,22 @@
   }
   window.addEventListener("hashchange", route);
   route();
+
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js").then(function (reg) {
+      function melde() {
+        if (document.getElementById("update")) { return; }
+        document.body.insertAdjacentHTML("beforeend", '<div id="update" role="alert">Neue Version verfügbar <button type="button">Jetzt laden</button></div>');
+        document.querySelector("#update button").addEventListener("click", function () { location.reload(); });
+      }
+      if (reg.waiting && navigator.serviceWorker.controller) { melde(); }
+      reg.addEventListener("updatefound", function () {
+        var w = reg.installing;
+        w.addEventListener("statechange", function () { if (w.state === "installed" && navigator.serviceWorker.controller) { melde(); } });
+      });
+      document.addEventListener("visibilitychange", function () { if (!document.hidden) { reg.update(); } });
+    });
+  }
 })();
 </script>
 </body>
