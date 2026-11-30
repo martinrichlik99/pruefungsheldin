@@ -1,0 +1,26 @@
+{
+  "id": "bwl",
+  "titel": "Anatomie in vivo & Bewegungslehre",
+  "kurz": "BWL",
+  "datum": "2026-12-04",
+  "aktiv": true,
+  "form": "Beispielprüfungsfragen WS 2026/27 wörtlich übernommen, Antworten aus dem Skript (Koza & Rath)",
+  "kapitel": [
+    { "nr": "1", "titel": "Die Basis" },
+    { "nr": "2", "titel": "Beobachtung & Beschreibung von Bewegung" },
+    { "nr": "3", "titel": "Nervensystem & Muskulatur" },
+    { "nr": "4", "titel": "Bindegewebe" },
+    { "nr": "5", "titel": "Assessments am Bewegungsapparat" },
+    { "nr": "6", "titel": "Motorisches Lernen" },
+    { "nr": "7", "titel": "Trainingslehre" }
+  ],
+  "gruppen": [
+    { "nr": "1", "titel": "Die Basis", "thema": "Kinematik, physiologische Bewegung", "praefix": ["1"] },
+    { "nr": "2", "titel": "Beobachtung & Beschreibung von Bewegung", "thema": "Ebenen, Gleichgewicht, Hebel, Aktivitätszustände, Spiraldynamik", "praefix": ["2"] },
+    { "nr": "3", "titel": "Nervensystem & Muskulatur", "thema": "Reflexe, Sensomotorik, Muskelarbeit", "praefix": ["3"] },
+    { "nr": "4", "titel": "Bindegewebe", "thema": "Aufbau, Kontrakturen, Turn-Over, Arthrokinematik", "praefix": ["4"] },
+    { "nr": "5", "titel": "Assessments am Bewegungsapparat", "thema": "Proportionen, Haltung, Bewegungsanalyse, Gang", "praefix": ["5"] },
+    { "nr": "6", "titel": "Motorisches Lernen", "thema": "Phasen und Interventionen", "praefix": ["6"] },
+    { "nr": "7", "titel": "Trainingslehre", "thema": "Reize, Superkompensation, Dehnen, Koordination", "praefix": ["7"] }
+  ]
+}

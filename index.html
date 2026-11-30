@@ -124,7 +124,8 @@
   .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
   .chip { font-size: 12px; font-weight: 700; letter-spacing: 0.03em; padding: 4px 12px; border-radius: 999px; background: #f5ede8; color: var(--leise); }
   .chip-wichtig { background: var(--gold-hell); color: var(--gold-text); }
-  .frage { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.35; margin-bottom: 24px; }
+  .frage { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.35; margin-bottom: 24px; white-space: pre-line; }
+  #frage-bild img { max-width: min(100%, 360px); margin: -8px 0 20px; }
   .optionen { display: flex; flex-direction: column; gap: 10px; margin-bottom: 22px; }
   .option { display: flex; align-items: center; gap: 14px; text-align: left; padding: 15px 20px; border-radius: 18px; border: 1.5px solid var(--linie); background: var(--karte); font-size: 16px; font-weight: 500; }
   .option::before { content: ""; width: 22px; height: 22px; border-radius: 7px; border: 2px solid #cdbfb8; flex-shrink: 0; }
@@ -146,6 +147,8 @@
   .erklaerung { color: #4a3b3d; font-size: 15.5px; max-width: 70ch; white-space: pre-line; }
   .loesung-bilder img { display: block; max-width: 100%; height: auto; margin: 4px 0 12px; border-radius: 8px; background: #fff; }
   .quelle { font-size: 13px; color: var(--leise); margin-top: 10px; }
+  .hinweis { font-size: 13px; color: var(--gold-text); background: var(--gold-hell); border-radius: 10px; padding: 6px 10px; margin: 12px 0 0; max-width: 70ch; }
+  .hinweis:empty { display: none; }
   .unten { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 20px; flex-wrap: wrap; }
   .melden { font-size: 14px; font-weight: 600; color: var(--leise); padding: 8px 4px; }
   .melden:hover { color: var(--himbeer-dunkel); }
@@ -286,12 +289,14 @@
     <article class="frage-karte">
       <div class="chips" id="chips"></div>
       <h2 class="frage" id="frage"></h2>
+      <div class="loesung-bilder" id="frage-bild"></div>
       <div id="antwortbereich"></div>
       <div class="rueckmeldung" id="rueckmeldung" aria-live="polite">
         <div class="urteil" id="urteil"></div>
         <div class="loesung" id="loesung"></div>
         <div class="loesung-bilder" id="loesung-bilder"></div>
         <div class="erklaerung" id="erklaerung"></div>
+        <p class="hinweis" id="hinweis"></p>
         <div class="quelle" id="quelle"></div>
         <div class="unten">
           <div class="unten-links">
@@ -341,8 +346,8 @@
     psycho: { titel: "Interaktion, Kommunikation und psychosoziale Aspekte in der Ergotherapie", kurz: "PRÜFUNG", datum: "2026-11-25", inhalt: ["dafert"] },
     dafert: { titel: "Burkhard Dafert", kurz: "DAFERT", datum: "2026-11-25", inhalt: ["psy-eh", "psy-buddy"] }
   };
-  var START = ["psycho", "pkim", "aphi1"];
-  var PRUEFUNGEN = ["kim", "kim-buddy", "patho", "patho-alt", "patho-buddy", "psy-eh", "psy-buddy", "aphi1"];
+  var START = ["bwl", "psycho", "pkim", "aphi1"];
+  var PRUEFUNGEN = ["bwl", "kim", "kim-buddy", "patho", "patho-alt", "patho-buddy", "psy-eh", "psy-buddy", "aphi1"];
   var ELTERN = {};
   Object.keys(ORDNER).forEach(function (o) { ORDNER[o].inhalt.forEach(function (k) { ELTERN[k] = o; }); });
   var PRUEFUNG = "";
@@ -600,6 +605,7 @@
       (f.prio === "hoch" ? '<span class="chip chip-wichtig">★ prüfungsrelevant</span>' : '') +
       (s && s.stufe === 0 ? '<span class="chip" style="background:var(--rot-hell);color:var(--rot)">zuletzt falsch</span>' : '');
     document.getElementById("frage").textContent = f.frage;
+    document.getElementById("frage-bild").innerHTML = f.frageBild ? '<img src="pruefungen/' + esc(PRUEFUNG + "/" + f.frageBild.src) + '" alt="' + esc(f.frageBild.alt) + '">' : "";
     document.getElementById("rueckmeldung").style.display = "none";
     document.getElementById("melden").textContent = stand.gemeldet[f.id] ? "⚑ gemeldet" : "⚑ Frage melden";
     zeichneAusschluss(f);
@@ -633,6 +639,7 @@
       return '<img src="pruefungen/' + esc(PRUEFUNG + "/" + b.src) + '" alt="' + esc(b.alt) + '" loading="lazy">';
     }).join("");
     document.getElementById("erklaerung").textContent = f.erklaerung;
+    document.getElementById("hinweis").textContent = f.hinweis ? "⚠ Hinweis: " + f.hinweis : "";
     document.getElementById("quelle").textContent = (f.seite ? "Skript Seite " + f.seite : meta.quelle || "Nicht im Skript") + (f.vorlesung ? " · Erklärung aus der Vorlesung " + f.vorlesung : "");
     document.getElementById("weiter").style.display = selbst ? "none" : "";
     box.style.display = "block";

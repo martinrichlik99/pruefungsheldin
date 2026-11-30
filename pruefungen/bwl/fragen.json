@@ -1,0 +1,1033 @@
+[
+ {
+  "id": "bwl-01",
+  "kapitel": "1",
+  "typ": "kurz",
+  "frage": "Kreuzen Sie dir korrekte Antwort an:\nKinetik bzw. Kinematik beschreibt:\n○ … wie und wohin bewegt sich ein Körper\n○ … warum bewegt sich ein Körper",
+  "hinweis": "Im PDF als Ankreuzfrage zu „Kinetik bzw. Kinematik“ gestellt – jeder Begriff passt zu einer der beiden Antworten, darum hier als Zuordnung.",
+  "antwortKurz": "Kinematik: WIE und WOHIN bewegt sich ein Körper.\nKinetik: WARUM bewegt sich ein Körper.",
+  "erklaerung": "Kinematik beschreibt räumliche Bewegungen in Abhängigkeit von der Zeit, ohne Masse und Kräfte. Kinetik untersucht die Auswirkung von Kräften auf den Bewegungszustand (Statik: warum entsteht KEINE Bewegung, Dynamik: warum entsteht Bewegung).",
+  "seite": 5,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-02",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Ebenen:\nOrdnen Sie die Bezeichnungen der Ebenen der Abbildung zu:\na / b / c … Frontalebene\na / b / c … Sagittalebene\na / b / c … Transversalebene",
+  "hinweis": "Im Prüfungs-PDF fehlen im Bild die Buchstaben a/b/c – die Lösung ist deshalb nach Farben angegeben.",
+  "frageBild": {
+   "src": "bilder/q02-ebenen.jpg",
+   "alt": "Menschliche Figur im Profil nach links blickend mit drei Körperebenen: gelbe senkrechte Ebene in Blickrichtung, blaue senkrechte Ebene quer durch den Körper, rote waagrechte Ebene auf Hüfthöhe"
+  },
+  "antwortKurz": "Frontalebene = blaue Ebene (parallel zur Stirn, läuft quer durch den Körper in die Bildtiefe)\nSagittalebene = gelbe Ebene (vom Rücken zum Bauch – die Figur schaut im Bild nach links)\nTransversalebene = rote, waagrechte Ebene (quer durch den Körper)",
+  "erklaerung": "Tipp: Erst schauen, wohin die Figur blickt (hier im Profil nach links). Die Ebene, die die Blickrichtung enthält, ist die Sagittalebene.\nFrontalebene: teilt in vorne (ventral) und hinten (dorsal). Sagittalebene: teilt in rechts und links. Transversalebene: teilt in oben (cranial) und unten (caudal).",
+  "seite": 10,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-03",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Ordnen Sie die Bewegungsrichtungen den jeweiligen Ebenen zu:\nIn der Frontalebene finden\na / b / c … Ab- und Adduktionsbewegungen statt\nIn der Sagittalebene finden\na / b / c … Flex- und Extensionsbewegungen statt\nIn der Transversalebene finden\na / b / c … Rotationsbewegungen statt",
+  "antwortKurz": "Frontalebene → Ab- und Adduktion (auch Lateralflexion)\nSagittalebene → Flexion und Extension (auch Ante-/Retroversion)\nTransversalebene → Rotationen (auch Pro-/Supination)",
+  "erklaerung": "Frontalebene: Bewegung um die sagittale Achse. Sagittalebene: Bewegung um die transversale Achse. Transversalebene: Bewegung um die Längsachse.",
+  "seite": 14,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-04",
+  "kapitel": "2",
+  "typ": "mc",
+  "frage": "Gleichgewichtslagen:\nKreuzen Sie die korrekte Aussage an:",
+  "optionen": [
+   "In einer stabilen Gleichgewichtslage liegt der Körperschwerpunkt über der Mitte der Unterstützungsfläche",
+   "In einer labilen Gleichgewichtslage liegt der Körperschwerpunkt über der Mitte der Unterstützungsfläche"
+  ],
+  "richtig": [
+   0
+  ],
+  "antwortKurz": "In einer stabilen Gleichgewichtslage liegt der Körperschwerpunkt über der Mitte der Unterstützungsfläche.",
+  "erklaerung": "Stabil: Schwerpunkt über der Mitte der Unterstützungsfläche, mindestens 3 Auflagepunkte. Labil: Schwerpunkt über dem Drehpunkt, schon die kleinste Bewegung bringt ihn an den Rand der Unterstützungsfläche.",
+  "seite": 18,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-05",
+  "kapitel": "2",
+  "typ": "mc",
+  "frage": "Hebelgesetz:\nKreuzen Sie die korrekte Aussage an:",
+  "optionen": [
+   "Druck auf eine anatomische Struktur wird als „Beanspruchung“ bezeichnet",
+   "Druck auf eine anatomische Struktur wird als „Belastung“ bezeichnet"
+  ],
+  "richtig": [
+   0
+  ],
+  "antwortKurz": "Druck auf eine anatomische Struktur wird als „Beanspruchung“ bezeichnet.",
+  "erklaerung": "Druck auf eine anatomische Struktur (z. B. Knorpel) = Beanspruchung. Die dem Druck zugrunde liegende Kraft = Belastung. Beanspruchung = Belastung / Fläche.",
+  "seite": 23,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-06",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Welcher Unterschied besteht zwischen einem zweiseitigen und einem einseitigen Hebel? Nenne Sie je ein Beispiel am menschlichen Körper",
+  "antwortKurz": "Zweiseitiger (zweiarmiger) Hebel: Drehpunkt liegt zwischen Kraft und Last – z. B. Hüftgelenk im Einbeinstand.\nEinseitiger (einarmiger) Hebel: Kraft und Last wirken auf derselben Seite des Drehpunkts – z. B. Ellbogengelenk mit Bizeps beim Tragen eines Gegenstands.",
+  "erklaerung": "Hüfte im Einbeinstand: Gewicht von Becken, Spielbein und Rumpf zieht auf der einen Seite nach unten, die Abduktoren ziehen auf der anderen Seite dagegen. Unterarm: Bizepssehne setzt näher an der Drehachse an als das Gewicht in der Hand, darum muss die Muskelkraft entsprechend größer sein.",
+  "seite": 25,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-07",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Aktivitätszustände:\na. Parkierfunktion\nb. Potenzielle Beweglichkeit\nc. Spielfunkton\nd. Stützfunktion\ne. Abstützaktivität\nf. Druckaktivität\ng. Abdruckaktivität\nh. Brückenaktivität\ni. Hängeaktivität\nWorauf weisen die beschriebenen Aktivitätszustände hin?\n____ Der Körperteil drückt nur mit seinem Eigengewicht auf die Unterlage\n____ der Aktivitätszustand mit der geringsten Muskelaktivität zwischen den Körperteilen\n____ Die Muskeln sind leicht ansprechbar auf Bewegung\n____ Aufgrund einer kleinen Unterstützungsfläche entsteht eine labile Gleichgewichtslage, die eine hohe Reaktionsbereitschaft der Muskulatur erfordert\n____ Die Extremität ist proximal am Rumpf aufgehängt, aber distal frei beweglich\n____ Die Extremität drückt mit mehr als ihrem Eigengewicht vertikal auf die Unterlage\n____ Der Druck auf die Unterlage ist nicht vertikal, es entstehen Rutschtendenzen, die durch fallverhindernde Muskelaktivität verhindert werden\n____ Durch erhöhten Druck eines Körperteils an der Kontaktstelle mit der Unterlage entsteht in den benachbarten Gelenken Kompression\n____ Die Körperabschnitte zwischen den Kontaktstellen mit der Unterlage müssen muskulär verspannt werden\n____ Die Muskulatur arbeitet im Gewölbe hebend oder fallverhindernd\n____ Es bestehen keine freien Hebel, daher besteht keine hohe Hubbelastung\n____ In den Gelenken entsteht eine Traktion",
+  "hinweis": "Für g (Abdruckaktivität) gibt es im PDF keine eigene Zeile – sie bleibt übrig.",
+  "antwortKurz": "a – nur Eigengewicht auf der Unterlage\na – geringste Muskelaktivität\nb – Muskeln leicht ansprechbar\nb – kleine Unterstützungsfläche, labil, hohe Reaktionsbereitschaft\nc – proximal aufgehängt, distal frei\nd – mehr als Eigengewicht vertikal\ne – nicht vertikal, Rutschtendenzen\nf – erhöhter Druck → Kompression\nh – Körperabschnitte dazwischen verspannt\nh – Gewölbe hebend/fallverhindernd\nh – keine freien Hebel\ni – Traktion",
+  "erklaerung": "Parkierfunktion: z. B. Lagerung. Potenzielle Beweglichkeit: z. B. Stand. Spielfunktion: z. B. Armschwingen. Stützfunktion: Arm auf dem Tisch aufgestützt. Abstützaktivität: Anlehnen an die Wand. Druckaktivität: im Sitz seitlich mit den Armen abstützen. Abdruckaktivität (g): beim Abdrücken entstehen Beschleunigungskräfte, eine Kontaktstelle wird aufgegeben. Brückenaktivität: 4-Füßler-Stand, Bridging. Hängeaktivität: Klimmzug, Geländer.",
+  "seite": 28,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-08",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Welcher Unterschied besteht zwischen einer Übung in geschlossener und offener Kette?",
+  "antwortKurz": "Geschlossene Kette: die Enden der Bewegungskette sind fixiert, das Eigengewicht der Extremität wird großteils an die Unterstützungsfläche abgegeben → Bewegung leichter.\nOffene Kette: nur ein Glied der Kette ist fixiert (z. B. Arm am Rumpf), das Ende ist frei → koordinativ anspruchsvoller, braucht mehr Kraft.",
+  "erklaerung": "Geschlossene Kette wird in der Praxis eingesetzt bei Muskelschwäche, Koordinationsdefiziten, noch nicht voller Belastbarkeit, zur Kräftigung, Mobilisation und Stabilisation; sie vermittelt Sicherheit. Ein Großteil der Alltagsaktivitäten der oberen Extremität passiert in der offenen Kette.",
+  "seite": 32,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-09",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Nennen Sie je ein Beispiel für eine Bewegung in offener und geschlossener Kette der Langfinger, des Daumens (in F- und S- Ebene), des Handgelenks (in allen 3 Ebenen), des Ellenbogens.",
+  "hinweis": "Beispiele für Daumen und die einzelnen Handgelenksebenen stehen nicht im Skript und sind ergänzt – andere sinnvolle Beispiele zählen genauso.",
+  "antwortKurz": "Langfinger: offen – Klavier spielen, mit Pinsel malen | geschlossen – Tastatur tippen, fest mit Stift schreiben\nDaumen F-Ebene: offen – Daumen in die Luft abspreizen | geschlossen – Daumen drückt seitlich gegen den Zeigefinger/Tischkante\nDaumen S-Ebene: offen – Daumen frei beugen/strecken | geschlossen – Handy mit dem Daumen festhalten und drücken\nHandgelenk S-Ebene: offen – winken, dirigieren | geschlossen – auf dem Tisch abstützen\nHandgelenk F-Ebene: offen – hämmern | geschlossen – Hand flach am Tisch, seitlich wischen\nHandgelenk T-Ebene (Pro-/Supination): offen – Suppe löffeln, Hand drehen | geschlossen – Hand flach auf dem Tisch, Unterarm dreht darüber\nEllbogen: offen – Glas zum Mund führen | geschlossen – Rollator schieben, sich aus dem Sessel hochstützen",
+  "erklaerung": "Faustregel: offen = das Ende der Kette (Finger, Hand) bewegt sich frei im Raum; geschlossen = das Ende hat Kontakt mit einer Unterlage oder ist fixiert und der Körper bewegt sich darüber. Die Beispiele für Langfinger, Hand und Arm stehen in der Tabelle im Skript.",
+  "seite": 33,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-10",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Nennen Sie die 3 Charakteristika von Distanzpunkten:",
+  "antwortKurz": "1. gut zu beobachten\n2. großer Abstand zum Gelenk\n3. großer Bewegungsausschlag bei Bewegung",
+  "erklaerung": "Distanzpunkte sind die Punkte an den Gelenkpartnern, die am weitesten von der Bewegungsachse entfernt sind. Zur Beurteilung braucht man immer 2: einen proximalen und einen distalen Distanzpunkt.",
+  "seite": 34,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-11",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Benennen Sie die abgebildete Bewegung:\nA Scharniertyp\nB Rotationstyp\nC translatorische Bewegung\nMit oder ohne Drehpunktverschiebung?",
+  "hinweis": "Im Prüfungs-PDF ist zu dieser Frage kein Bild enthalten – die Lösung beschreibt die drei Bewegungstypen allgemein.",
+  "antwortKurz": "Scharniertyp: die Distanzpunkte bewegen sich auf einem Bogen um einen Drehpunkt (z. B. Flexion/Extension).\nRotationstyp: Drehung um die Längsachse, die Distanzpunkte liegen am „Zeiger“ der Bewegung.\nTranslatorisch: Verschiebung ohne Drehung, die Achsen der Verschiebekörper bleiben parallel.",
+  "erklaerung": "Zur Drehpunktverschiebung: Bleibt der Drehpunkt an Ort und Stelle, ist es eine Bewegung ohne Drehpunktverschiebung. Wandert der Drehpunkt mit (z. B. weil sich auch der proximale Gelenkpartner bewegt), ist es eine Bewegung mit Drehpunktverschiebung. Die Varianten sind im Skript auf S. 36 abgebildet.",
+  "seite": 36,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-12",
+  "kapitel": "3",
+  "typ": "kurz",
+  "frage": "Biomechanik der Muskulatur:\nWahr/falsch:\n____ Die Unfähigkeit des Muskels zur unbegrenzten Verlängerung wird als aktive Insuffizienz bezeichnet\n____ Bei der isometrischen Muskelkontraktion verändert sich die Muskelfaserlänge\n____ Bei der dynamisch-exzentrischen Muskelarbeit verlängert sich der arbeitende Muskel\n____ Dynamisch konzentrische Muskelarbeit wird als negativer Hub bezeichnet\n____ Eingelenkige Muskeln liegen meist gelenknahe und kontrollieren intersegmentale Bewegungen\n____ „fast twitch Fasern“ sind sehr ausdauernd, aber können keine hohen Kräfte entwickeln\n____ Die Schwerkraft ist ein notwendiger Stimulus für den Erhalt der Muskelfunktion",
+  "antwortKurz": "falsch – das ist die passive Insuffizienz\nfalsch – isometrisch bleibt die Länge gleich\nwahr\nfalsch – negativer Hub = exzentrisch\nwahr\nfalsch – das gilt für slow twitch (Typ I)\nwahr",
+  "erklaerung": "Aktive Insuffizienz = Muskel kann sich nicht vollständig zusammenziehen. Konzentrisch gegen die Schwerkraft = positiver Hub. Fast twitch (Typ II) ermüden schnell, entwickeln aber hohe Kräfte. Typ I sitzt vor allem in der stabilisierenden, fallverhindernden Muskulatur, darum braucht sie die Schwerkraft als Reiz.",
+  "seite": 46,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-13",
+  "kapitel": "7",
+  "typ": "kurz",
+  "frage": "Beschreiben Sie den Ablauf einer postisometrischen Relaxation (=Contract Relax =CHRS-Dehnen)",
+  "antwortKurz": "1. Zu dehnenden Muskel in Dehnstellung bringen\n2. Diesen Muskel isometrisch submaximal bis maximal anspannen, 2–10 Sekunden halten\n3. Entspannen\n4. Dann (weiter) dehnen – als Eigen- oder Fremddehnung",
+  "erklaerung": "Vorteile: reaktive Mehrdurchblutung und Kräftigung durch die vorhergehende Anspannung, Aufmerksamkeit auf den Muskel → besseres Körpergefühl. Andere Namen: AED, PNF-Dehnen, PIR, Sherrington I.",
+  "seite": 128,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-14",
+  "kapitel": "4",
+  "typ": "kurz",
+  "frage": "Arthrokinematik:\nOrdnen Sie die Begriffe der Beschreibungen zu:\nA … Osteokinematik\nB … Arthrokinematik\n____ Aktive und passive Bewegungen der Knochen im Raum\n____ Flexion & Extension\n____ Die Bewegung der Gelenkflächen zueinander",
+  "antwortKurz": "A – Bewegungen der Knochen im Raum\nA – Flexion & Extension\nB – Bewegung der Gelenkflächen zueinander",
+  "erklaerung": "Osteokinematik: Flexion/Extension, Ab-/Adduktion, Rotationen. Arthrokinematik: Rollen, Gleiten, Traktion, Kompression.",
+  "seite": 76,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-15",
+  "kapitel": "4",
+  "typ": "lueckentext",
+  "frage": "Konvex-Konkav-Regel: vervollständigen Sie die folgenden Aussagen:\nWird der konvexe Gelenkpartner bewegt, findet ein Gleiten in die ___ Richtung statt.\nWird der konkave Gelenkpartner bewegt, findet ein Gleiten in die ___ Richtung statt.",
+  "luecken": [
+   "gegensinnige",
+   "gleiche"
+  ],
+  "antwortKurz": "konvex bewegt → gegensinnige Richtung\nkonkav bewegt → gleiche Richtung",
+  "erklaerung": "Regel nach Kaltenborn & Evjenth. Das Rollen geht immer in die Bewegungsrichtung des Knochens, nur das Gleiten hängt davon ab, ob der bewegte Partner konvex oder konkav ist.",
+  "seite": 77,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-16",
+  "kapitel": "5",
+  "typ": "lueckentext",
+  "frage": "Körperbau und Proportionen:\nErgänzen Sie das hypothetische Normverhältnis:\nOberlänge : Unterlänge = ___\nOberschenkellänge : Unterschenkellänge = ___\nLänge der Körperabschnitte Becken : Thorax : Kopf = ___",
+  "luecken": [
+   "1 : 1",
+   "1 : 1",
+   "1/5 : 2/5 : 2/5"
+  ],
+  "antwortKurz": "Oberlänge : Unterlänge = 1 : 1\nOberschenkel : Unterschenkel = 1 : 1\nBecken : Thorax : Kopf = 1/5 : 2/5 : 2/5",
+  "erklaerung": "Der Trochanterpunkt halbiert die Körperlänge. Die Oberlänge (Becken, Brustkorb, Kopf) wird in Fünftel geteilt, die Unterlänge (Beine) in Hälften.",
+  "seite": 79,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-17",
+  "kapitel": "5",
+  "typ": "mc",
+  "frage": "Welches Bückverhalten sollte bei einer Oberkörper-Plus-Länge gewählt werden?",
+  "optionen": [
+   "horizontal",
+   "vertikal"
+  ],
+  "richtig": [
+   1
+  ],
+  "antwortKurz": "Vertikal.",
+  "erklaerung": "Oberkörper + bedeutet beim Bücken einen langen Lastarm. Beim vertikalen Bücktyp (in die Knie gehen, Oberkörper aufrecht) bleibt der Hebel kurz und der Rücken wird geschont.",
+  "seite": 79,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-18",
+  "kapitel": "3",
+  "typ": "kurz",
+  "frage": "Motorische Kontrolle:\nOrdnen Sie die Beschreibungen zu:\nEigenreflex (a) oder Fremdreflex (b)\n____ Muskeldehnreflex\n____ Längenkontrollsystem\n____ Aktivierte Antischwerkraftmuskulatur erhält kontinuierliche, langsame Dehnungsreize, die sehr langsam kontrahierende Muskelanteile mit geringer Kraft aktivieren\n____ Die Kontraktion eines gedehnten Muskels ist immer mit einer Relaxation des Antagonisten gekoppelt\n____ Dient als Schutz- oder Fluchtreaktionen\n____ Sensible Afferenzen werden auf mehreren segmentalen Ebenen in interneuronalen Netzen verschaltet",
+  "antwortKurz": "a – Muskeldehnreflex\na – Längenkontrollsystem\na – Antischwerkraftmuskulatur, langsame Dehnungsreize\na – Kontraktion gekoppelt mit Relaxation des Antagonisten\nb – Schutz- oder Fluchtreaktion\nb – Verschaltung auf mehreren Segmenten",
+  "erklaerung": "Eigenreflex: Verschaltung über 1 Synapse, 1 bis wenige Segmente. Fremdreflex: Afferenzen v. a. aus Haut und Schleimhaut, Verschaltung über mehrere Segmente in Interneuronen-Netzen.",
+  "seite": 44,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-19",
+  "kapitel": "3",
+  "typ": "kurz",
+  "frage": "Sensomotorisches System:\nOrdnen Sie die Beschreibungen zu:\nZielsensomotorik (a) oder Stützsensomotorik (b)\n____ dynamische Sicherung der Haltung\n____ rückgekoppelter und geregelter Prozess zur Bewegungsausführung\n____ Antizipieren des Bewegungsergebnisses\n____ Anpassung der sensomotorischen Handlungsstrategie an die Aufgabenstellung\n____ Regulation von Haltung, Stellung + Gleichgewicht",
+  "antwortKurz": "b – dynamische Sicherung der Haltung\na – rückgekoppelter, geregelter Prozess\na – Antizipieren des Ergebnisses\na – Anpassung der Handlungsstrategie\nb – Regulation von Haltung, Stellung + Gleichgewicht",
+  "erklaerung": "Zielsensomotorik = die Bewegungshandlung. Stützsensomotorik = Haltung, Stellung und Gleichgewicht (statische und dynamische Sicherung).",
+  "seite": 42,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-20",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Wahr/falsch:\n____ Weiterlaufende Bewegungen sind Bewegungsausschläge in anderen Gelenken, die nicht der zielgerichteten Verwirklichung der Primärbewegung dienen\n____ An einer weiterlaufenden Bewegung sind mehrere Drehpunkte beteiligt",
+  "antwortKurz": "falsch – sie DIENEN der zielgerichteten Verwirklichung der Primärbewegung\nwahr – mehrere Drehpunkte und Distanzpunkte",
+  "erklaerung": "Bewegung wählt den Weg des geringsten Widerstands, darum sind alle Gelenke mit Bewegungskomponenten in Zielrichtung beteiligt. Treten weiterlaufende Bewegungen zu früh auf, spricht das für eine reduzierte neuromuskuläre Kontrolle.",
+  "seite": 96,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-21",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Beschreiben Sie die weiterlaufende Bewegung bei der Abduktion des Armes (in der F-Ebene) bis zu den Bewegungen in der BWS",
+  "antwortKurz": "Abduktion im Schultergelenk → weiterlaufend Außenrotation (Aufwärtsdrehung) der Scapula und Anheben des Schultergürtels (scapulothorakaler Rhythmus) → weiterlaufend Lateralflexion der BWS zur Gegenseite (Wirbelsäule wird zur Armseite konvex).",
+  "erklaerung": "Die Abbildung im Skript (S. 97) zeigt den Arm in Abduktion über den Kopf, die Wirbelsäule neigt sich weiterlaufend zur Gegenseite. Die Bewegung wird gleichsinnig über mehrere Drehpunkte weitergegeben.",
+  "seite": 97,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-22",
+  "kapitel": "5",
+  "typ": "mc",
+  "frage": "Eine Gegenaktivität ist eine … Widerlagerung.",
+  "optionen": [
+   "passive",
+   "aktive"
+  ],
+  "richtig": [
+   1
+  ],
+  "antwortKurz": "Aktive Widerlagerung.",
+  "erklaerung": "Weiterlaufende Bewegungen werden durch Gegenaktivität gebremst = aktive Widerlagerung: antagonistische, stabilisierende Muskelaktivität oder kontrolliertes Bremsen.",
+  "seite": 98,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-23",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Ordnen Sie die Begriffe zu:\nA Gegenaktivität\nB Gegenbewegung\n____ ist eine antagonistische, stabilisierende Muskelaktivität\n____ ist eine Bewegung in die entgegengesetzte Richtung",
+  "antwortKurz": "A – antagonistische, stabilisierende Muskelaktivität\nB – Bewegung in die entgegengesetzte Richtung",
+  "erklaerung": "Bei der Gegenbewegung schöpfen zwei entgegengesetzte Bewegungen das Bewegungsausmaß des Gelenks voll aus. Genutzt wird das bei der widerlagernden Mobilisation.",
+  "seite": 98,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-24",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Ein/e Patient*in in der Rehabilitationsphase nach einer Schulterverletzung hebt den Schultergürtel und klagt über Schmerzen in der Lendenwirbelsäule beim Einsortieren von Geschirr in den Oberschrank der Küche.\n- Beschreiben Sie die Pathologie im Bewegungsverhalten in der Fachsprache der funktionellen Bewegungslehre (Verhalten des Schultergürtels, Verhalten der LWS & deren Bezeichnung)\n- Welche Übungen instruieren Sie, um das pathologische Bewegungsverhalten zu vermeiden? (Patient*innen-Sprache)",
+  "hinweis": "Die Übungs-Formulierungen sind Beispiele und stehen so nicht im Skript.",
+  "antwortKurz": "Fachsprache: Weil die Flexion/Abduktion im Schultergelenk eingeschränkt ist, weicht die Bewegung aus: Elevation des Schultergürtels und weiterlaufende Extension der LWS (Hyperlordose). Die weiterlaufende Bewegung wird nicht widerlagert (fehlende Gegenaktivität der Bauchmuskulatur) = Ausweichbewegung / Ausweichmechanismus.\nPatient*innen-Sprache: „Lassen Sie die Schultern tief und breit.“ „Ziehen Sie den Bauchnabel leicht nach innen, das Becken bleibt aufgerichtet.“ „Stellen Sie sich nah an den Schrank oder auf einen sicheren Tritt.“ „Räumen Sie schwere Teller ins untere Fach.“",
+  "erklaerung": "Ausweichbewegungen sind unökonomische, von der Bewegungsrichtung abweichende weiterlaufende Bewegungen oder Widerlagerungen; mit der Zeit werden Strukturen dadurch falsch belastet. Ursachen hier: Schmerzen und Bewegungseinschränkung nach der Schulterverletzung. Bei der Instruktion zählt Alltagssprache statt Fachbegriffen.",
+  "seite": 101,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-25",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Das Gleichgewicht wird bestimmt durch:\n-\n-\n-",
+  "antwortKurz": "- die Unterstützungsfläche\n- die Bewegungsrichtung\n- den Körperschwerpunkt",
+  "erklaerung": "Standfestigkeit besteht, solange die Schwerlinie (Körperschwerpunkt → Erdmittelpunkt) durch die Unterstützungsfläche geht.",
+  "seite": 99,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-26",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Mit welchen beiden Gleichgewichtsreaktionen antwortet der Körper auf das Verschieben des Körperschwerpunktes?\n-\n-",
+  "antwortKurz": "- Entgegensetzen eines Gegengewichts\n- Veränderung der Unterstützungsfläche",
+  "erklaerung": "Gegengewicht: wenn die Unterstützungsfläche nicht verändert werden kann. Veränderung der Unterstützungsfläche: in Richtung der Primärbewegung, z. B. Schritte beim Gehen.",
+  "seite": 100,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-27",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Nennen Sie 4 Ursachen von Ausweichmechanismen:",
+  "antwortKurz": "- Schmerzen\n- Bewegungseinschränkungen in den Gelenken\n- periphere Lähmungen bzw. Paresen\n- zentrale Bewegungsstörungen\n- Koordinationsdefizite\n(4 davon reichen)",
+  "erklaerung": "Ausweichbewegungen, die das Gehen betreffen, heißen Hinkmechanismus.",
+  "seite": 101,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-28",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Welche Unterstützungsfläche entsteht beim beidbeinigen Stehen mit Eislaufschuhen/auf Ski? Welche beim Einbeinstand?",
+  "antwortKurz": "Beidbeinig mit Eislaufschuhen/Ski: die ganze Fläche, die von beiden Kufen/Skiern eingerahmt wird – also die Auflagelinien plus die Fläche dazwischen.\nEinbeinstand: nur die Auflage des Standbeins (beim Eislaufschuh nur eine schmale Kufenlinie) → sehr kleine Fläche, labiles Gleichgewicht.",
+  "erklaerung": "Unterstützungsfläche = die von den Auflagepunkten eingerahmte Fläche, nicht nur die Auflageflächen selbst. Je kleiner die Fläche, desto labiler das Gleichgewicht und desto mehr Gleichgewichtsarbeit (Equilibriumsreaktionen).",
+  "seite": 16,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-29",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Nennen Sie 7 der 8 Beobachtungskriterien für den menschlichen Gang:",
+  "antwortKurz": "1. Vorwärtstransport des Körpers\n2. Schrittfrequenz\n3. Körperlängsachse\n4. Spurbreite\n5. Schrittlänge\n6. Beinachsen und Abrollen des Fußes\n7. Gehbewegungen der Körperabschnitte Becken und Beine\n8. Armbewegungen",
+  "erklaerung": "Nach Klein-Vogelbach. Schrittfrequenz in der Norm 108–120 Schritte/Minute. Abweichen der Körperlängsachse zur Standbeinseite = Duchenne-Hinken, Absinken des Beckens auf der Gegenseite = Trendelenburg-Zeichen.",
+  "seite": 103,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-30",
+  "kapitel": "4",
+  "typ": "kurz",
+  "frage": "Was geschieht bei Ruhigstellung (z.B. im Gips) bzw. bei zu wenig Bewegung auf Ebene des Bindegewebes und was kann ich als Therapeut*in dagegen tun?",
+  "antwortKurz": "Was passiert: Der Körper baut nicht benötigtes Gewebe ab – zuerst die Grundsubstanz (Gleitschicht fehlt). Zwischen den Kollagenfasern bilden sich chemische Querbrücken („Verklebungen“), später feste Cross links. Kapseln und Bänder verkürzen → Kontraktur. Muskeln, Haut und Knochen atrophieren (bis Inaktivitätsosteoporose), die Viskosität steigt, die Belastbarkeit sinkt.\nWas tun: Ruhigstellung so kurz und mit so wenig Gelenken wie möglich; früh und mehrmals täglich bis ans Bewegungsende bewegen; angepasste, schmerzfreie Belastungsreize setzen; vorher aufwärmen; dehnen; langsam steigern und Wundheilungs- und Turn-Over-Zeiten beachten.",
+  "erklaerung": "Wasserlösliche Verklebungen lassen sich durch Bewegung und Durchblutungssteigerung lösen. Cross links nur noch durch lange, häufig wiederholte Zugreize über die Bewegungsgrenze hinaus, ohne das Gewebe zu verletzen – der Umbau dauert 200–500+ Tage.",
+  "seite": 68,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-31",
+  "kapitel": "5",
+  "typ": "mc",
+  "frage": "Welche Körperreferenzpunkte nutze ich bei der Haltungsanalyse von der Seite?",
+  "optionen": [
+   "Ohr, Schulter, Trochanter, Mitte Kniegelenk, Knöchel",
+   "Kinn, Brustbein, Schambein, Kniescheibe, Vorfuß",
+   "Ohr, Acromion, SIAS, Caput fibulae, Malleolus lateralis"
+  ],
+  "richtig": [
+   0
+  ],
+  "antwortKurz": "Ohr, Schulter, Trochanter, Mitte Kniegelenk, Knöchel.",
+  "erklaerung": "Im Schwerelot liegen von der Seite u. a. äußerer Gehörgang, Hüft-, Knie- und Sprunggelenk; Trochanter, Kniemitte und Os naviculare stehen übereinander. Die SIAS liegt vorne am Becken und ist kein Lotpunkt der Seitenansicht.",
+  "seite": 81,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-32",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Eine Patientin arbeitet bei der Post und klagt über Kraftlosigkeit im Oberarm beim Heben von Paketen. Du verdächtigst aufgrund der Diagnose und deiner Handlungsanalyse, dass eine Schwäche im Bizeps vorliegt. In welcher Ausgangsstellung kannst du den M. bizeps brachii im Hinblick auf die Kraftgrade 0-2 testen?\na. Seitenlage\nb. Rückenlage\nc. Bauchlage\nIn welcher Ausgangslage die Kraftgrade 3-5?\n○ Seitenlage\n○ Rückenlage\n○ Bauchlage",
+  "hinweis": "Die Ausgangsstellungen stehen nicht im Skript – Antwort aus Fachwissen (Muskelfunktionstest nach Janda).",
+  "antwortKurz": "Kraftgrade 0–2: Seitenlage (Ellbogenbeugung auf der Unterlage, Schwerkraft weitgehend ausgeschaltet).\nKraftgrade 3–5: Rückenlage (Ellbogenbeugung gegen die Schwerkraft nach oben).",
+  "erklaerung": "Bei Kraftstufe 0–2 schafft der Muskel die Bewegung nicht gegen die Schwerkraft. Darum wird so gelagert, dass die Ellbogenbeugung waagrecht auf der Unterlage abläuft (Seitenlage). Ab Kraftstufe 3 muss der Muskel gegen die Schwerkraft arbeiten: In Rückenlage hebt die Ellbogenbeugung den Unterarm nach oben (Kraftstufen nach Janda, Skript S. 95).",
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-33",
+  "kapitel": "3",
+  "typ": "mc",
+  "frage": "Was versteht man unter „Antagonist“?",
+  "optionen": [
+   "Hauptakteur",
+   "Mitspieler",
+   "Gegenspieler"
+  ],
+  "richtig": [
+   2
+  ],
+  "antwortKurz": "Gegenspieler.",
+  "erklaerung": "Agonist = Hauptmuskel (Wettkämpfer), Synergist = Mitspieler, Antagonist = Gegenspieler.",
+  "seite": 48,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-34",
+  "kapitel": "3",
+  "typ": "mc",
+  "frage": "Welches ist die Aufgabe des Antagonisten bei der Durchführung einer Bewegung?",
+  "optionen": [
+   "Kontrolliert Loslassen",
+   "Fest und rasch Anspannen",
+   "Mit-Anspannen mit dem Hauptmuskel"
+  ],
+  "richtig": [
+   0
+  ],
+  "antwortKurz": "Kontrolliert loslassen.",
+  "erklaerung": "Der Antagonist muss die Bewegung des Agonisten zulassen: Er gibt kontrolliert nach und bremst bei Bedarf. Würde er fest anspannen oder mitanspannen, würde er die Bewegung blockieren.",
+  "seite": 48,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-35",
+  "kapitel": "5",
+  "typ": "mc",
+  "frage": "Was versteht man unter „posturaler Kontrolle“?",
+  "optionen": [
+   "Rumpfkontrolle",
+   "Beinkontrolle",
+   "Armkontrolle"
+  ],
+  "richtig": [
+   0
+  ],
+  "antwortKurz": "Rumpfkontrolle.",
+  "erklaerung": "Die Rumpfkontrolle ist die Voraussetzung, damit Arme und Beine im vollen Ausmaß und mit genug Kraft eingesetzt werden können. Ermöglicht durch Equilibriumsreaktionen und Stell-/Gleichgewichtsreaktionen.",
+  "seite": 102,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-36",
+  "kapitel": "1",
+  "typ": "mc",
+  "frage": "Was ist „normale“ physiologische Bewegung und welche 3 Eigenschaften sind kennzeichnend dafür?",
+  "optionen": [
+   "Harmonisch",
+   "Dynamisch",
+   "Automatisch",
+   "ökonomisch"
+  ],
+  "richtig": [
+   0,
+   2,
+   3
+  ],
+  "antwortKurz": "Physiologische Bewegung = Bewegungsverhalten des gesunden Menschen (von Klein-Vogelbach als „hypothetische Norm“ beschrieben). Kennzeichen: harmonisch, automatisch, ökonomisch.",
+  "erklaerung": "Automatisch: erlernte Abläufe laufen unbewusst ab. Ökonomisch: nur die nötige Energie, maximaler Erfolg, wenig Verschleiß. Harmonisch: alle Strukturen arbeiten optimal zusammen – rund, koordiniert, fließend. „Dynamisch“ gehört nicht zu den drei Kennzeichen.",
+  "seite": 8,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-37",
+  "kapitel": "2",
+  "typ": "mc",
+  "frage": "Welche sind die Hauptaufgaben des Körperabschnitts Becken beim Bewegen?",
+  "optionen": [
+   "Dynamische Stabilisierung",
+   "Gegengewicht bei Gleichgewichtsreaktionen",
+   "Fortbewegung",
+   "Stützfunktion",
+   "Balance zwischen Brustkorb und Beinen",
+   "Dosierung weiterlaufender Bewegungen"
+  ],
+  "richtig": [
+   0,
+   4,
+   5
+  ],
+  "antwortKurz": "Dynamische Stabilisierung, Balance zwischen Brustkorb und Beinen, Dosierung weiterlaufender Bewegungen.",
+  "erklaerung": "Dazu kommt die koordinierte Kraftübertragung der Beinbewegungen auf die Wirbelsäule. Fortbewegung und Stützfunktion sind Aufgaben der Beine, Gegengewicht bei Gleichgewichtsreaktionen eine Aufgabe von Armen und Kopf.",
+  "seite": 21,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-38",
+  "kapitel": "4",
+  "typ": "mc",
+  "frage": "Eine Patientin mit Arthrose an den Fingergelenken kommt in die Therapie. Sie klagt über stärkere Schmerzen und steife Gelenke bei diesem nasskalten Winter. Ihr Ziel ist es mit weniger Schmerzen und besserer Fingerbeweglichkeit ihr Gemüse für das Mittagessen schneiden zu können. Was kannst du ihr zur Vorbereitung des Gewebes raten bevor sie mit dem Kochen beginnt?",
+  "hinweis": "„Hände aneinander reiben und durchmassieren“ ist als richtig gewertet (Wärme durch Reibung) – das steht so nicht wörtlich im Skript.",
+  "optionen": [
+   "Kalte Linsenbäder durchführen",
+   "Hände in warmem Wasser baden oder Thermophor auflegen",
+   "locker langsam aktiv bewegen und dann eventuell die Hände gegenseitig passiv vorsichtig durchmobilisieren",
+   "Die Hände aneinander reiben und die Gelenke durchmassieren",
+   "Die Gelenke knacksen lassen"
+  ],
+  "richtig": [
+   1,
+   2,
+   3
+  ],
+  "antwortKurz": "Hände in warmem Wasser baden oder Thermophor auflegen; locker langsam aktiv bewegen und dann eventuell passiv durchmobilisieren; Hände aneinander reiben und die Gelenke durchmassieren.",
+  "erklaerung": "Thixotropie: kaltes Gewebe ist zäh, durch Wärme und Bewegung wird die Grundsubstanz dünnflüssiger, das Gewebe weicher und elastischer. Kälte (kalte Linsenbäder) bewirkt das Gegenteil. Gelenke knacksen lassen bereitet das Gewebe nicht vor.",
+  "seite": 70,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-39",
+  "kapitel": "4",
+  "typ": "mc",
+  "frage": "Warum ist Aufwärmen und Dehnen zur Erhöhung der Beweglichkeit des menschlichen Gewebes wichtig?",
+  "optionen": [
+   "Zur Förderung der Durchblutung",
+   "zur Stärkung des Gewebes",
+   "zur besseren Immunabwehr im Gewebe",
+   "Um die Materialeigenschaften der biologischen Strukturen positiv zu beeinflussen"
+  ],
+  "richtig": [
+   3
+  ],
+  "antwortKurz": "Um die Materialeigenschaften der biologischen Strukturen positiv zu beeinflussen.",
+  "erklaerung": "Aufwärmen überwindet die viskosen Bremseigenschaften und nutzt die Thixotropie; gehaltenes Dehnen nutzt Kriechen und Entspannung des Gewebes. Es geht also um die Materialeigenschaften (Dehnbarkeit, Viskosität, Elastizität …).",
+  "seite": 75,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-40",
+  "kapitel": "5",
+  "typ": "mc",
+  "frage": "Wofür ist posturale Kontrolle im Alltag wichtig?",
+  "optionen": [
+   "Zur Stabilisierung des Rumpfes im Sitz, Stand und Gehen",
+   "Zur Handlungsplanung von Alltagstätigkeiten",
+   "Zur Stabilisierung des Rumpfes während der Durchführung von Alltagstätigkeiten"
+  ],
+  "richtig": [
+   0,
+   2
+  ],
+  "antwortKurz": "Zur Stabilisierung des Rumpfes im Sitz, Stand und Gehen und während der Durchführung von Alltagstätigkeiten.",
+  "erklaerung": "Posturale Kontrolle = Rumpfkontrolle: der Körperschwerpunkt wird über der Unterstützungsfläche stabilisiert, damit die Extremitäten bewegt werden können, ohne die Rumpfstabilität zu verlieren. Handlungsplanung ist eine kognitive Leistung.",
+  "seite": 102,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-41",
+  "kapitel": "3",
+  "typ": "mc",
+  "frage": "Welche Muskeln sind Antagonisten des M. Extensor Digitorum Communis?",
+  "hinweis": "Die Muskeln stehen nicht im Skript – Antwort aus Anatomie-Fachwissen.",
+  "optionen": [
+   "Flexor Digitorum Superficialis und Flexor Digitorum Profundus",
+   "Extensor Carpi Radialis Brevis und Extensor Carpi Radialis Longus",
+   "Palmaris Longus"
+  ],
+  "richtig": [
+   0
+  ],
+  "antwortKurz": "Flexor Digitorum Superficialis und Flexor Digitorum Profundus.",
+  "erklaerung": "Der M. extensor digitorum communis streckt die Finger – Gegenspieler sind also die Fingerbeuger (oberflächlich und tief). Die Extensores carpi radiales strecken das Handgelenk (eher Synergisten), der Palmaris longus beugt das Handgelenk, nicht die Finger.",
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-42",
+  "kapitel": "5",
+  "typ": "mc",
+  "frage": "Was fällt bei dieser Fehlhaltung auf und was sind mögliche Beschwerden oder Folgen? (komprimierte Haltung von der Seite)",
+  "hinweis": "Im PDF steht die Antwortliste optisch unter Frage 43 – inhaltlich gehört sie zu dieser Frage.",
+  "frageBild": {
+   "src": "bilder/q42-haltung.jpg",
+   "alt": "Frau im roten Sport-Outfit von der Seite in komprimierter Haltung"
+  },
+  "optionen": [
+   "Muskelverspannungen zwischen den Schulterblättern",
+   "Gestauchtes Hohlkreuz mit Quellbäuchlein vorne und Knick hinten",
+   "Vorgekipptes Becken",
+   "Kniegelenke nach hinten durchgedrückt",
+   "Nacken gut aufgerichtet bis leicht hyperextendiert",
+   "Gestauchter Nacken mit Kinn-zur-Brust-Presshaltung des Kopfes",
+   "BWS hyperextendiert",
+   "Fixierte S-Form der Wirbelsäule, fehlende Aufrichtung",
+   "Becken, Kopf und Schultern vergleichsweise nach vorne geschoben",
+   "Sternum nach unten gesunken",
+   "Rücken- und Nackenprobleme vorprogrammiert",
+   "Eingeschränkte Armbeweglichkeit",
+   "Erschwerte Atmung"
+  ],
+  "richtig": [
+   1,
+   5,
+   7,
+   9,
+   10,
+   11,
+   12
+  ],
+  "antwortKurz": "Komprimierte Haltung: Sternum nach unten gesunken, gestauchtes Hohlkreuz mit Quellbäuchlein vorne und Knick hinten, gestauchter Nacken mit Kinn-zur-Brust-Presshaltung, fixierte S-Form ohne Aufrichtung. Folgen: Rücken- und Nackenprobleme vorprogrammiert, eingeschränkte Armbeweglichkeit, erschwerte Atmung.",
+  "erklaerung": "Die übrigen Antworten gehören zu anderen Haltungstypen: vorgekipptes Becken, durchgedrückte Knie, aufgerichteter/hyperextendierter Nacken, BWS hyperextendiert und Verspannungen zwischen den Schulterblättern = Vorwärtshaltung; Becken, Kopf und Schultern nach vorne geschoben = Rückwärtshaltung.",
+  "seite": 84,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-43",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Es kommt ein*e Patient*in mit Schmerzen in der Lendenwirbelsäule zu dir zur Beratung des Arbeitsplatzes. Bei der Haltungsanalyse fällt dir eine Hyperlordose der Lendenwirbelsäule auf. Welche verbale Hilfestellung zur Förderung der Körperwahrnehmung um aus dieser Haltung zu kommen, fällt dir dazu ein?",
+  "hinweis": "Die Formulierungen sind Beispiele und stehen so nicht im Skript.",
+  "antwortKurz": "Beispiele: „Lassen Sie das Steißbein Richtung Fersen sinken.“ „Machen Sie den unteren Rücken lang.“ „Das Schambein kommt ein wenig Richtung Bauchnabel.“ „Wachsen Sie mit dem Scheitel Richtung Decke.“ „Die Knie bleiben locker, nicht durchdrücken.“",
+  "erklaerung": "Ziel ist die lotrechte Haltung: aufgerichtete Becken- und Kopfhaltung, unterer Rücken lang, Nacken offen (Skript S. 82). In der Spiraldynamik entspricht das dem Aufrichteprinzip: Kopf und Becken rollen spiegelsymmetrisch ein → die Wirbelsäule wird lang. Wichtig ist eine bildhafte, verständliche Sprache, die die Körperwahrnehmung anspricht.",
+  "seite": 82,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-44",
+  "kapitel": "4",
+  "typ": "mc",
+  "frage": "Wie lange dauert ca. der Gewebeumbau von Bindegewebe?",
+  "optionen": [
+   "20-30 Tage",
+   "200-500 Tage",
+   "6 Jahre"
+  ],
+  "richtig": [
+   1
+  ],
+  "antwortKurz": "200–500 Tage.",
+  "erklaerung": "Fibroblasten bauen sich laufend auf und ab, dadurch erneuert sich das Bindegewebe je nach Alter und Zustand innerhalb von 200–500+ Tagen vollständig.",
+  "seite": 53,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-45",
+  "kapitel": "4",
+  "typ": "mc",
+  "frage": "Welche Aufgaben hat Bindegewebe?",
+  "optionen": [
+   "Wasserspeicher",
+   "Energiespeicher",
+   "Stabilität und Form",
+   "Übertragung von Kräften",
+   "Transport von Abbauprodukten",
+   "Bildung von Knochen, Knorpeln, Sehnen Faszien, Fettgewebe etc.",
+   "Wundheilung",
+   "Regulierung von Nährstoffaufnahme und –verteilung"
+  ],
+  "richtig": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "antwortKurz": "Alle genannten Antworten sind richtig.",
+  "erklaerung": "Laut Skript: Grundgerüst (Form, Stabilität), Bildung von Knochen, Knorpel, Sehnen, Faszien, Fettgewebe, Wasserspeicher, Energiespeicher (Fett), Wundheilung, Beteiligung an der Immunabwehr, Leitbahnen für Nerven und Gefäße, Transport von Abbauprodukten, Übertragung von Kräften, Regulierung von Nährstoffaufnahme und -verteilung.",
+  "seite": 52,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-46",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Es kommt im Zuge einer Arbeitsplatzberatung ein 35jähriger Klient mit Rückenproblemen in der LWS und klassischer Rückwärtshaltung. Er sitzt die meiste Zeit des Tages am PC. Was könntest du machen bzw. raten? Nenne mindestens 3 Ansatzmöglichkeiten, davon mind. eine die Haltung betreffend.",
+  "antwortKurz": "Haltung: Körperwahrnehmung schulen und aktive Aufrichtung üben – Becken aufrichten, Brustbein heben, Scheitel Richtung Decke, Kopf über dem Brustkorb.\nArbeitsplatz: ergonomisch einrichten (Sesselhöhe, Bildschirm auf Augenhöhe, Tisch, Unterarme abgelegt).\nBewegung im Alltag: regelmäßige Pausen, Positionswechsel, dynamisch sitzen, zwischendurch aufstehen.\nTraining: Dehnen für sitzende Berufe (statisch 10–15 Sek., 2–3 Serien, 2–3×/Woche), Kräftigung von Rumpf und Rückenstreckern, Ausdauertraining.",
+  "erklaerung": "Rückwärtshaltung: Rücken nach hinten geschoben, Rundrücken, Becken, Kopf und Schultern nach vorne; Folge u. a. vermehrte Belastung der LWS (Skript S. 83). Dehnempfehlung für einseitig belastete, sitzende Menschen: Skript S. 130. Weitere sinnvolle Ideen zählen ebenfalls.",
+  "seite": 83,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-47",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Wie äußert sich eine Störung der posturalen Kontrolle nach Schlaganfall. Nenne ein Beispiel.",
+  "hinweis": "Steht nicht im Skript – Antwort aus ergotherapeutischem Fachwissen.",
+  "antwortKurz": "Die Rumpfkontrolle ist einseitig gestört: asymmetrische Haltung, Gewicht wird auf die nicht betroffene Seite verlagert, verminderte oder fehlende Gleichgewichtsreaktionen zur betroffenen Seite.\nBeispiel: Der Patient sitzt schief und kippt zur betroffenen Seite, sobald er im Sitzen nach etwas greift – er kann den Rumpf nicht stabil halten, während er den Arm bewegt.",
+  "erklaerung": "Ohne posturale Kontrolle kann der Körperschwerpunkt nicht über der Unterstützungsfläche gehalten werden, darum gelingen Arm- und Beinbewegungen nicht ohne Verlust der Rumpfstabilität.",
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-48",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Wie äußert sich eine Störung der posturalen Kontrolle bei Parkinson. Nenne ein Beispiel.",
+  "hinweis": "Steht nicht im Skript – Antwort aus ergotherapeutischem Fachwissen.",
+  "antwortKurz": "Gleichgewichtsreaktionen sind verlangsamt und zu klein, die Haltung ist vornübergebeugt und steif, Schutzschritte kommen zu spät → Fallneigung nach vorne (Propulsion) oder hinten (Retropulsion).\nBeispiel: Beim Öffnen einer Tür oder bei einem kleinen Schubs nach hinten macht die Person mehrere kleine Trippelschritte rückwärts und stürzt.",
+  "erklaerung": "Verschiebt sich der Körperschwerpunkt, braucht es schnelle Gleichgewichtsreaktionen (Gegengewicht, Veränderung der Unterstützungsfläche) – genau die sind bei Parkinson gestört.",
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-49",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Eine ältere Patientin mit Parkinson und Retropulsionstendenz (Tendenz nach rückwärts zu fallen) würde gerne wieder einmal im freien Stehen sicher in der Küche etwas kochen können. Überlege dir eine Übung für die Patientin um die posturale Kontrolle zu trainieren.",
+  "hinweis": "Steht nicht im Skript – Antwort aus ergotherapeutischem Fachwissen.",
+  "antwortKurz": "Beispiel: Stand an der Küchenarbeitsfläche (Sicherheit vorne, Therapeutin dahinter). Die Patientin verlagert das Gewicht bewusst nach vorne auf die Vorfüße und greift nach Gegenständen vorne und seitlich (Topf, Kochlöffel, Gewürz). Steigerung: Hände von der Arbeitsfläche lösen, Schrittstellung mit großem Schritt nach hinten als Schutzschritt üben, nach oben und zur Seite greifen, dabei umrühren (Dual-Task).",
+  "erklaerung": "Körperschwerpunkt nach vorne über die Unterstützungsfläche bringen, die Unterstützungsfläche gezielt vergrößern (Schrittstellung) und posturale Kontrolle in der echten Alltagssituation üben – motorisches Lernen ist zielbezogen und alltagsnah am wirksamsten.",
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-50",
+  "kapitel": "6",
+  "typ": "kurz",
+  "frage": "Ordne die Reihenfolge der Phasen des motorischen Lernens:\na. Automatische Phase\nb. Kognitive Phase\nc. Assoziative Phase",
+  "antwortKurz": "b → c → a\n1. Kognitive Phase (frühes Stadium)\n2. Assoziative Phase (mittleres Stadium)\n3. Automatische Phase (spätes Stadium)",
+  "erklaerung": "Kognitiv: bewusst, Versuch und Irrtum, viel Aufmerksamkeit. Assoziativ: flüssiger, weniger Fehler, noch störbar. Automatisch: unbewusst, ökonomisch, Dual-Tasking möglich.",
+  "seite": 109,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-51",
+  "kapitel": "6",
+  "typ": "kurz",
+  "frage": "Wie erkennst du, dass du selbst oder ein Klient beim motorischen Lernen von der kognitiven in die assoziative Phase kommt? Nenne 3 Beispiele.",
+  "antwortKurz": "- Die Bewegung wird regelmäßiger, feiner und flüssiger\n- Fehler werden geringer und seltener\n- Die Person erkennt Fehler im Ablauf selbst (interne Vergleichskriterien)\n- Die Informationsaufnahme automatisiert sich, die Zielerreichung ist wiederholbar\n- Fortschritte werden langsamer",
+  "erklaerung": "In der kognitiven Phase ist die Ausführung grob, das Timing schlecht, es gibt rasche Fortschritte, aber das Ziel wird selten wiederholt erreicht (< 3 Mal).",
+  "seite": 109,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-52",
+  "kapitel": "6",
+  "typ": "kurz",
+  "frage": "Wie kannst du als Therapeutin eine Klientin beim motorischen Lernen unterstützen. Nenne 3 Möglichkeiten der Intervention.",
+  "antwortKurz": "- Zielbezug: Lernziel gemeinsam formulieren\n- Feedback und Instruktion (verbal oder manipulativ)\n- Aufmerksamkeit lenken (Fokus)\n- Vorzeigen/Imitieren\n- Mentales Üben\n- Motivation nutzen\n- Umgebung anpassen und steigern\n- Physisches Üben, variieren, Transfer auf neue Situationen",
+  "erklaerung": "Lernbeeinflussende Faktoren laut Skript. Wichtig: nicht immer dieselbe Übung, sondern variieren und abändern – Freude, Sinn, Humor.",
+  "seite": 110,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-53",
+  "kapitel": "7",
+  "typ": "mc",
+  "frage": "Ein Klient erzählt dir, dass die Übungen zum Kraftaufbau der Hand mit einer Wasserflasche, die du ihm das letzte Mal gegeben hast, zu leicht sind. Du kontrollierst die Übungen. Sie werden korrekt und in der gewünschten Wiederholungsanzahl ausgeführt. Was kannst du tun, damit ein Trainingseffekt erzielt werden kann?",
+  "optionen": [
+   "Es liegt ein schwach überschwelliger Reiz vor: härter trainieren.",
+   "Es liegt ein unterschwelliger Reiz vor: 2. Oder 3. Serie an Wiederholungen oder stärkerer Reiz z.B. mehr Gewicht",
+   "Es liegt ein schwach überschwelliger Reiz vor: schonen.",
+   "Es liegt ein unterschwelliger Reiz vor: komplexere Übung wählen."
+  ],
+  "richtig": [
+   1
+  ],
+  "antwortKurz": "Es liegt ein unterschwelliger Reiz vor: 2. oder 3. Serie an Wiederholungen oder stärkerer Reiz, z. B. mehr Gewicht.",
+  "erklaerung": "Reizstufenregel: unterschwellig = keine Wirkung, schwach überschwellig = funktionserhaltend, stark überschwellig = Anpassung, zu stark = schädigend. Prinzip der ansteigenden Belastung: Ist eine Übung nicht mehr anstrengend (Sättigung), muss gesteigert werden – allmählich, über Reizintensität, Reizumfang usw.",
+  "seite": 115,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-54",
+  "kapitel": "7",
+  "typ": "kurz",
+  "frage": "Was besagt das Superkompensationsmodell von Jakowlew und warum ist es für die Therapie relevant?",
+  "antwortKurz": "Ein Trainingsreiz lenkt den Körper aus dem Gleichgewicht: Belastung → Ermüdung → Erholung → Superkompensation (Leistungsniveau über dem Ausgangsniveau). Kommt der nächste Reiz am Höhepunkt der Superkompensation, steigt die Leistung. Kommt kein Reiz, fällt sie aufs Ausgangsniveau zurück; kommen Reize zu früh/zu oft, sinkt sie (Übertraining).\nRelevanz: Belastung und Erholung richtig dosieren; Patient*innen lernen, ihre Belastbarkeit einzuschätzen und Übungen sowie Alltagsbelastungen (Haushalt, Garten, Freizeit) sinnvoll aufzuteilen.",
+  "erklaerung": "Grob setzt die Superkompensation nach 1–2 Tagen ein und dauert ca. 2–3 Tage – das ist aber sehr ungenau und hängt von Struktur, Reiz und Trainingszustand ab. Im Leistungssport ist das Modell überholt, für die Therapie aber hilfreich.",
+  "seite": 117,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-55",
+  "kapitel": "7",
+  "typ": "mc",
+  "frage": "Ist statisches oder dynamisches Dehnen besser?",
+  "optionen": [
+   "Statisches Dehnen ist besser.",
+   "Dynamisches Dehnen ist besser.",
+   "Je nach Zielsetzung und Zielgruppe hat jede Dehnmethode ihre Berechtigung."
+  ],
+  "richtig": [
+   2
+  ],
+  "antwortKurz": "Je nach Zielsetzung und Zielgruppe hat jede Dehnmethode ihre Berechtigung.",
+  "erklaerung": "Laut Freiwald führen alle Dehnmethoden zu besserer Gelenksbeweglichkeit; heute wird ein Methodenpluralismus bevorzugt.",
+  "seite": 129,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-56",
+  "kapitel": "7",
+  "typ": "mc",
+  "frage": "Die effektivste Dehnmethode um ein Gelenk aufzudehnen ist...",
+  "optionen": [
+   "Statisches Dehnen SS",
+   "Dynamisches Dehnen DS",
+   "Anspannen-Entspannen-Dehnen/ CR/CHRS",
+   "Agonistische Kontraktion und Dehnen/AC",
+   "Anspannen-Entspannen-Agonistische Kontraktion und Dehnen/CR-AC)"
+  ],
+  "richtig": [
+   4
+  ],
+  "antwortKurz": "Anspannen-Entspannen-Agonistische Kontraktion und Dehnen (CR-AC).",
+  "erklaerung": "Reihenfolge der Wirksamkeit für die Gelenkamplitude: CR-AC, gefolgt von AC, DS und CR sowie SS.",
+  "seite": 129,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-57",
+  "kapitel": "7",
+  "typ": "mc",
+  "frage": "Wie lange sollte gedehnt werden, um die Beweglichkeit im Alltag zu fördern bzw. zu erhalten?",
+  "optionen": [
+   "5-10 Sekunden",
+   "10-30 Sekunden",
+   "30-60 Sekunden"
+  ],
+  "richtig": [
+   1
+  ],
+  "antwortKurz": "10–30 Sekunden.",
+  "erklaerung": "Empfehlung für den Alltag: mit statischem Dehnen beginnen, 10–30 Sekunden, 1–3 Serien, 1–2× pro Woche.",
+  "seite": 130,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-58",
+  "kapitel": "7",
+  "typ": "mc",
+  "frage": "Welche Aussage ist richtig (mehrere Richtige sind möglich)?",
+  "optionen": [
+   "Koordinationstraining ist nicht so anstrengend und kann daher nach dem Krafttraining durchgeführt werden.",
+   "Koordinationstraining ist eine komplexe Anforderung und sollte daher vor Kraft- oder Ausdauertraining durchgeführt werden.",
+   "Koordination sollte eher früher im Trainingsablauf, jedoch immer nach dem Aufwärmen, durchgeführt werden, damit noch keine Ermüdung eintritt und die Verletzungsgefahr gering bleibt.",
+   "Koordinationstraining ist nicht so anspruchsvoll für die Gelenke und kann daher gut zum Aufwärmen genutzt werden."
+  ],
+  "richtig": [
+   1,
+   2
+  ],
+  "antwortKurz": "Koordinationstraining ist eine komplexe Anforderung und gehört vor Kraft- oder Ausdauertraining – früh im Ablauf, aber immer nach dem Aufwärmen.",
+  "erklaerung": "Reihenfolge laut Skript: 1. Aufwärmen, 2. evtl. kurz dehnen/mobilisieren, 3. Koordination inkl. Stabilisation/Propriozeption, 4. Kraft, 5. Ausdauer, 6. Abwärmen, 7. evtl. dehnen. Ermüdung beeinträchtigt die Koordination und erhöht die Verletzungsgefahr.",
+  "seite": 135,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-59",
+  "kapitel": "7",
+  "typ": "kurz",
+  "frage": "Wieso ist ein gezieltes Training in der Therapie relevant? Nenne mind. 2 Gründe.",
+  "antwortKurz": "- Es ist wesentlicher Bestandteil einer gelungenen Rehabilitation in Bezug auf Teilhabe und Handlungsperformanz\n- Es löst Anpassungseffekte aus → Leistungszuwachs oder Erhalt von Strukturen bzw. des ganzen Körpersystems\n- Bewegung schützt vor Stress, verbessert Organfunktionen, senkt das Herzinfarktrisiko, verbessert Lebensqualität und geistige Gesundheit, reduziert Haltungsbeschwerden und degenerative Veränderungen",
+  "erklaerung": "Gilt für orthopädische und neurologische Rehabilitation genauso wie für Geriatrie, Pädiatrie und Psychiatrie. Belastung und Belastbarkeit müssen sich die Waage halten.",
+  "seite": 112,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-60",
+  "kapitel": "5",
+  "typ": "mc",
+  "frage": "Bei Ansicht von hinten: welche anatomische Struktur kann mir bei der Analyse der Aufrichtung des Fersenbeines helfen?",
+  "optionen": [
+   "Malleolus lateralis",
+   "Malleolus medialis",
+   "Achillessehne"
+  ],
+  "richtig": [
+   2
+  ],
+  "antwortKurz": "Die Achillessehne.",
+  "erklaerung": "Bei optimaler Haltung steht der Kalkaneus in Verlängerung der Achillessehne – also in Neutralstellung bezüglich Inversion und Eversion.",
+  "seite": 87,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-61",
+  "kapitel": "4",
+  "typ": "kurz",
+  "frage": "Welche Faktoren können eine Knochenheilung verzögern oder verhindern?",
+  "antwortKurz": "- überschießende oder zu geringe Entzündungsreaktion\n- Infektion (Osteomyelitis)\n- ungenügende Blutversorgung/Vaskularisierung\n- Rauchen\n- Diabetes mellitus\n- Immunsuppressiva",
+  "erklaerung": "Folge kann eine Pseudarthrose bzw. fehlende Heilung und Stabilität sein.",
+  "seite": 66,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-62",
+  "kapitel": "4",
+  "typ": "kurz",
+  "frage": "Warum hängen Nacken- oder andere Schmerzen mit Stress zusammen – aus bindegeweblicher/faszialer Sicht?",
+  "antwortKurz": "Faszien enthalten Myofibroblasten – Bindegewebszellen mit kontraktilen Elementen, die die Faszienspannung anpassen. Sie werden v. a. vom Sympathikus innerviert. Bei Stress ist der Sympathikus aktiv → die Faszienspannung steigt → Nacken- oder Rückenschmerzen. Das fasziale Gewebe reagiert also sensibel auf Emotionen.",
+  "erklaerung": "Faszien bilden ein zusammenhängendes Netz durch den ganzen Körper und verteilen Kräfte über das gesamte System.",
+  "seite": 58,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-63",
+  "kapitel": "4",
+  "typ": "kurz",
+  "frage": "Zu welchem Bindegewebetyp gehören Knochen, Knorpel und Fettgewebe?",
+  "antwortKurz": "Zum Bindegewebe im weiteren Sinn (Stützgewebe bzw. Fettgewebe).",
+  "erklaerung": "Bindegewebe im engeren Sinn: kollagenes (lockeres/straffes), elastisches und retikuläres Bindegewebe.",
+  "seite": 63,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-64",
+  "kapitel": "4",
+  "typ": "kurz",
+  "frage": "Zu welchem Bindegewebetyp gehören Gelenkskapseln?",
+  "antwortKurz": "Zum straffen faserigen Bindegewebe – geflechtartig angeordnet (zugfest in alle Richtungen).",
+  "erklaerung": "Straffes Bindegewebe mit parallelen Fasern findet man dagegen in Sehnen, Sehnenscheiden und Bändern.",
+  "seite": 57,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-65",
+  "kapitel": "4",
+  "typ": "kurz",
+  "frage": "Was versteht man unter „Turn-Over-Zeit“ von Gewebe und warum ist es wichtig diese Zeiten in der Therapie zu kennen?",
+  "antwortKurz": "Turn-Over-Zeit = die Zeit, die ein bestimmtes Gewebe braucht, um sich auf Zellebene (extrazellulärer Raum) vollständig auf- und abzubauen.\nWichtig, weil sich Entlastungsphasen, Nachbehandlungsschemata und die Dosierung von Trainings-/Therapiereizen danach richten („bewegungs-, belastungs-, trainingsstabil“). Während des Umbaus ist das Gewebe vorübergehend geschwächt – zu viele oder falsche Reize erhöhen das Risiko einer (Wieder-)Verletzung.",
+  "erklaerung": "Beispiel Gelenk: Nach Ruhigstellung ist der Knorpel „weich“, darum langsamer Belastungsaufbau über 2–3 Wochen.",
+  "seite": 71,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-66",
+  "kapitel": "4",
+  "typ": "mc",
+  "frage": "Wie gehe ich damit um, wenn Patient:innen Schmerzen bei meiner Behandlung äußern?",
+  "optionen": [
+   "Die therapeutischen Reize sollten sich an Schmerzaussagen von Patient:innen richten. Ich will nicht, dass meine Behandlung starke anhaltende Schmerzen auslöst. Es kann allerdings eine Irritation nach der Behandlung auftreten, aber nicht bestehen bleiben.",
+   "Je schmerzhafter desto besser. Verklebungen müssen schließlich gelöst werden.",
+   "Ich möchte unter keinen Umständen Schmerzen auslösen, auch kein Ziehen. Dann behandle ich besser weder passiv noch aktiv."
+  ],
+  "richtig": [
+   0
+  ],
+  "antwortKurz": "Die therapeutischen Reize richten sich nach den Schmerzangaben: keine starken, anhaltenden Schmerzen auslösen; eine Irritation nach der Behandlung darf auftreten, aber nicht bestehen bleiben.",
+  "erklaerung": "Bei der Behandlung sollte gerade noch ein „Ziehen“ wahrgenommen werden (A-delta-Faser-Aktivität), aber nie anhaltender Schmerz (C-Faser-Aktivität) – sonst wird eine neue Entzündungsreaktion ausgelöst.",
+  "seite": 74,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-67",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Nenne die vier Bewegungsprinzipien der Spiraldynamik",
+  "antwortKurz": "1. Aufrichteprinzip\n2. Gewölbeprinzip\n3. Spiralprinzip\n4. Wellenprinzip",
+  "erklaerung": "Aufrichteprinzip: spiegelsymmetrisches Einrollen von Kopf und Becken → Elongation der Wirbelsäule. Gewölbeprinzip: C-Bogen in Fuß und Hand. Spiralprinzip: Torsion, C- und S-Bogen → spiralige Verschraubung. Wellenprinzip: zeitlich organisiert mit Rhythmus, Frequenz, Amplitude.",
+  "seite": 37,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-68",
+  "kapitel": "2",
+  "typ": "mc",
+  "frage": "Wo im Körper gibt es z.B. das Gewölbeprinzip der Spiraldynamik?",
+  "optionen": [
+   "Fussquergewölbe",
+   "Handquergewölbe",
+   "Wirbelsäulenaufrichtung",
+   "Beinachse"
+  ],
+  "richtig": [
+   0,
+   1
+  ],
+  "antwortKurz": "Fußquergewölbe und Handquergewölbe.",
+  "erklaerung": "Hände und Füße sind in der Spiraldynamik die Koordinationseinheiten mit Gewölbeprinzip. Wirbelsäulenaufrichtung = Aufrichteprinzip, Beinachse = Spiralprinzip.",
+  "seite": 38,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-69",
+  "kapitel": "2",
+  "typ": "mc",
+  "frage": "Wo im Körper gibt es z. B. das Spiralprinzip in der Spiraldynamik?",
+  "optionen": [
+   "Beinachse (beim Stehen und Gehen z.B.)",
+   "Armverschraubung beim Greifen und zum Mund führen (essen)",
+   "Handquergewölbe",
+   "Fussquergewölbe"
+  ],
+  "richtig": [
+   0,
+   1
+  ],
+  "antwortKurz": "Beinachse (beim Stehen und Gehen) und Armverschraubung beim Greifen und zum Mund führen.",
+  "erklaerung": "Arme und Beine sind in der Spiraldynamik die Koordinationseinheiten mit Spiralprinzip; Hand- und Fußquergewölbe folgen dem Gewölbeprinzip.",
+  "seite": 22,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-70",
+  "kapitel": "4",
+  "typ": "mc",
+  "frage": "Wie können wasserlösliche Crosslinks gelöst werden?",
+  "hinweis": "„Temperaturreiz“ ist als richtig gewertet: Das Skript nennt Durchblutungssteigerung, und Wärme steigert die Durchblutung – wörtlich steht der Temperaturreiz nicht im Skript.",
+  "optionen": [
+   "Adäquaten Bewegungsreiz setzen",
+   "Adäquaten Temperaturreiz setzen",
+   "Gar nicht, nur operativ"
+  ],
+  "richtig": [
+   0,
+   1
+  ],
+  "antwortKurz": "Durch einen adäquaten Bewegungsreiz und einen adäquaten Temperaturreiz.",
+  "erklaerung": "Laut Skript lassen sich die frühen, „wasserlöslichen“ Verklebungen durch Bewegen und Durchblutungssteigerung lösen – wie Klebstoff im Pullover, der ausgewaschen wird. Wärme steigert die Durchblutung. Erst feste Cross links lassen sich nicht mehr lösen.",
+  "seite": 68,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-71",
+  "kapitel": "4",
+  "typ": "mc",
+  "frage": "Wann kann eine Narbe noch mehr Vernarben?",
+  "optionen": [
+   "Wenn ich zuviel Reiz setze, sodass Entzündungsparameter ausgeschüttet werden",
+   "Wenn ich zuwenig Reiz setze, sodass die Narbe sich übermäßig zusammenzieht und verhärtet",
+   "Wenn das Bindgewebe genetisch zu einer hypertrophen oder keloiden Narbe neigt",
+   "Nie",
+   "Immer"
+  ],
+  "richtig": [
+   0,
+   1,
+   2
+  ],
+  "antwortKurz": "Bei zu viel Reiz (Entzündung), bei zu wenig Reiz (Narbe zieht sich zusammen und verhärtet) und bei genetischer Neigung zu hypertrophen oder keloiden Narben.",
+  "erklaerung": "Die Therapie ist eine Gratwanderung: genug Reize, damit sich das Gewebe verlängert und umbaut, aber nur so viele, dass keine zusätzlichen Cross links oder Verletzungen entstehen.",
+  "seite": 69,
+  "prio": "normal"
+ },
+ {
+  "id": "bwl-72",
+  "kapitel": "2",
+  "typ": "mc",
+  "frage": "Was versteht man in der Spiraldynamik unter „Autoelongation der Wirbelsäule“?",
+  "optionen": [
+   "Zusammensinken der Wirbelsäule",
+   "Spiralige Verschraubung der Wirbelsäule aus eigener Kraft nach dem Spiralprinzip",
+   "Aufrichtung der Wirbelsäule aus eigener Kraft nach dem Aufrichteprinzip"
+  ],
+  "richtig": [
+   2
+  ],
+  "antwortKurz": "Aufrichtung der Wirbelsäule aus eigener Kraft nach dem Aufrichteprinzip.",
+  "erklaerung": "Aufrichteprinzip: Das spiegelsymmetrische Einrollen der Pole Kopf und Becken bewirkt eine Elongation der Wirbelsäule und sorgt für strukturelles Spannungsgleichgewicht.",
+  "seite": 37,
+  "prio": "normal"
+ }
+]

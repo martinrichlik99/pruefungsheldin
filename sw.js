@@ -1,5 +1,5 @@
 // Bei jedem Update VERSION hochzählen – sonst erscheint der Update-Hinweis nicht
-const VERSION = "pruefungsheldin-1";
+const VERSION = "pruefungsheldin-2";
 const ASSETS = ["./", "icons/icon.svg", "icons/icon-192.png"];
 
 self.addEventListener("install", e => {
