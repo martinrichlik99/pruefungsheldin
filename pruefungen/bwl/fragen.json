@@ -106,7 +106,7 @@
   "typ": "kurz",
   "frage": "Nennen Sie je ein Beispiel für eine Bewegung in offener und geschlossener Kette der Langfinger, des Daumens (in F- und S- Ebene), des Handgelenks (in allen 3 Ebenen), des Ellenbogens.",
   "hinweis": "Beispiele für Daumen und die einzelnen Handgelenksebenen stehen nicht im Skript und sind ergänzt – andere sinnvolle Beispiele zählen genauso.",
-  "antwortKurz": "Langfinger: offen – Klavier spielen, mit Pinsel malen | geschlossen – Tastatur tippen, fest mit Stift schreiben\nDaumen F-Ebene: offen – Daumen in die Luft abspreizen | geschlossen – Daumen drückt seitlich gegen den Zeigefinger/Tischkante\nDaumen S-Ebene: offen – Daumen frei beugen/strecken | geschlossen – Handy mit dem Daumen festhalten und drücken\nHandgelenk S-Ebene: offen – winken, dirigieren | geschlossen – auf dem Tisch abstützen\nHandgelenk F-Ebene: offen – hämmern | geschlossen – Hand flach am Tisch, seitlich wischen\nHandgelenk T-Ebene (Pro-/Supination): offen – Suppe löffeln, Hand drehen | geschlossen – Hand flach auf dem Tisch, Unterarm dreht darüber\nEllbogen: offen – Glas zum Mund führen | geschlossen – Rollator schieben, sich aus dem Sessel hochstützen",
+  "antwortKurz": "Langfinger: geschlossen – Tastatur tippen, Handy halten, auf den Fingerspitzen abstützen, an einer Kletterleiste hängen | offen – Klavier spielen, Computermaus klicken, Faust öffnen und schließen\nDaumen S-Ebene: geschlossen – einen Ball drücken | offen – Fernbedienung drücken\nDaumen F-Ebene: geschlossen – Controller bedienen, am Handy wischen | offen – Daumen hoch\nHandgelenk T-Ebene: geschlossen – Türknauf drehen | offen – mit einem Löffel umrühren, gestikulieren\nHandgelenk F-Ebene: geschlossen – Tisch von links nach rechts abwischen | offen – nach links und rechts winken\nHandgelenk S-Ebene: geschlossen – sich an einer Wand anlehnen | offen – aus dem Handgelenk trommeln, dirigieren\nEllbogen: offen – Glas zum Mund führen, Bizeps-Curls mit Gewicht | geschlossen – Liegestütz, Klimmzug",
   "erklaerung": "Faustregel: offen = das Ende der Kette (Finger, Hand) bewegt sich frei im Raum; geschlossen = das Ende hat Kontakt mit einer Unterlage oder ist fixiert und der Körper bewegt sich darüber. Die Beispiele für Langfinger, Hand und Arm stehen in der Tabelle im Skript.",
   "seite": 33,
   "prio": "normal"
@@ -281,7 +281,7 @@
   "typ": "kurz",
   "frage": "Ein/e Patient*in in der Rehabilitationsphase nach einer Schulterverletzung hebt den Schultergürtel und klagt über Schmerzen in der Lendenwirbelsäule beim Einsortieren von Geschirr in den Oberschrank der Küche.\n- Beschreiben Sie die Pathologie im Bewegungsverhalten in der Fachsprache der funktionellen Bewegungslehre (Verhalten des Schultergürtels, Verhalten der LWS & deren Bezeichnung)\n- Welche Übungen instruieren Sie, um das pathologische Bewegungsverhalten zu vermeiden? (Patient*innen-Sprache)",
   "hinweis": "Die Übungs-Formulierungen sind Beispiele und stehen so nicht im Skript.",
-  "antwortKurz": "Fachsprache: Weil die Flexion/Abduktion im Schultergelenk eingeschränkt ist, weicht die Bewegung aus: Elevation des Schultergürtels und weiterlaufende Extension der LWS (Hyperlordose). Die weiterlaufende Bewegung wird nicht widerlagert (fehlende Gegenaktivität der Bauchmuskulatur) = Ausweichbewegung / Ausweichmechanismus.\nPatient*innen-Sprache: „Lassen Sie die Schultern tief und breit.“ „Ziehen Sie den Bauchnabel leicht nach innen, das Becken bleibt aufgerichtet.“ „Stellen Sie sich nah an den Schrank oder auf einen sicheren Tritt.“ „Räumen Sie schwere Teller ins untere Fach.“",
+  "antwortKurz": "Fachsprache:\nSchultergürtel: Hochziehen bzw. Elevation des Schultergürtels als Ausweichbewegung.\nLWS: vermehrte Extension bzw. Lordosierung (Hohlkreuz) als Ausweichbewegung.\nDadurch entsteht eine unökonomische Bewegung und eine vermehrte Belastung der Lendenwirbelsäule.\nPatient*innen-Sprache:\n„Versuchen Sie, die Schultern während des Hochhebens locker und unten zu lassen. Ziehen Sie sie nicht zu den Ohren.“\n„Heben Sie den Arm langsam und kontrolliert nach oben.“\n„Achten Sie darauf, dass Sie dabei kein Hohlkreuz machen und Ihren Rücken möglichst stabil halten.“\n„Üben Sie das Armheben vor einem Spiegel, damit Sie Ihre Schulter- und Rückenhaltung beobachten können.“\nDie Bewegung zunächst in einem schmerzarmen Bewegungsbereich üben und langsam steigern.",
   "erklaerung": "Ausweichbewegungen sind unökonomische, von der Bewegungsrichtung abweichende weiterlaufende Bewegungen oder Widerlagerungen; mit der Zeit werden Strukturen dadurch falsch belastet. Ursachen hier: Schmerzen und Bewegungseinschränkung nach der Schulterverletzung. Bei der Instruktion zählt Alltagssprache statt Fachbegriffen.",
   "seite": 101,
   "prio": "normal"
@@ -331,7 +331,7 @@
   "kapitel": "5",
   "typ": "kurz",
   "frage": "Nennen Sie 7 der 8 Beobachtungskriterien für den menschlichen Gang:",
-  "antwortKurz": "1. Vorwärtstransport des Körpers\n2. Schrittfrequenz\n3. Körperlängsachse\n4. Spurbreite\n5. Schrittlänge\n6. Beinachsen und Abrollen des Fußes\n7. Gehbewegungen der Körperabschnitte Becken und Beine\n8. Armbewegungen",
+  "antwortKurz": "1. Vorwärtstransport des Körpers\n2. Schrittfrequenz\n3. Körperlängsachse\n4. Spurbreite\n5. Schrittlänge\n6. Beinachsen und Abrollen des Fußes\n7. Gehbewegung der Körperabschnitte Becken und Beine\n8. Armbewegung",
   "erklaerung": "Nach Klein-Vogelbach. Schrittfrequenz in der Norm 108–120 Schritte/Minute. Abweichen der Körperlängsachse zur Standbeinseite = Duchenne-Hinken, Absinken des Beckens auf der Gegenseite = Trendelenburg-Zeichen.",
   "seite": 103,
   "prio": "normal"
@@ -507,10 +507,12 @@
    "Um die Materialeigenschaften der biologischen Strukturen positiv zu beeinflussen"
   ],
   "richtig": [
+   0,
+   1,
    3
   ],
-  "antwortKurz": "Um die Materialeigenschaften der biologischen Strukturen positiv zu beeinflussen.",
-  "erklaerung": "Aufwärmen überwindet die viskosen Bremseigenschaften und nutzt die Thixotropie; gehaltenes Dehnen nutzt Kriechen und Entspannung des Gewebes. Es geht also um die Materialeigenschaften (Dehnbarkeit, Viskosität, Elastizität …).",
+  "antwortKurz": "Zur Förderung der Durchblutung, zur Stärkung des Gewebes und um die Materialeigenschaften der biologischen Strukturen positiv zu beeinflussen.",
+  "erklaerung": "Aufwärmen steigert die Durchblutung und überwindet die viskosen Bremseigenschaften (Thixotropie); gehaltenes Dehnen nutzt Kriechen und Entspannung des Gewebes – das verbessert die Materialeigenschaften (Dehnbarkeit, Viskosität, Elastizität …) und stärkt das Gewebe. Mit der Immunabwehr hat es nichts zu tun.",
   "seite": 75,
   "prio": "normal"
  },
@@ -538,17 +540,18 @@
   "kapitel": "3",
   "typ": "mc",
   "frage": "Welche Muskeln sind Antagonisten des M. Extensor Digitorum Communis?",
-  "hinweis": "Die Muskeln stehen nicht im Skript – Antwort aus Anatomie-Fachwissen.",
+  "hinweis": "Die Muskeln stehen nicht im Skript – Lösung laut Buddy-Antworten.",
   "optionen": [
    "Flexor Digitorum Superficialis und Flexor Digitorum Profundus",
    "Extensor Carpi Radialis Brevis und Extensor Carpi Radialis Longus",
    "Palmaris Longus"
   ],
   "richtig": [
-   0
+   0,
+   2
   ],
-  "antwortKurz": "Flexor Digitorum Superficialis und Flexor Digitorum Profundus.",
-  "erklaerung": "Der M. extensor digitorum communis streckt die Finger – Gegenspieler sind also die Fingerbeuger (oberflächlich und tief). Die Extensores carpi radiales strecken das Handgelenk (eher Synergisten), der Palmaris longus beugt das Handgelenk, nicht die Finger.",
+  "antwortKurz": "Flexor Digitorum Superficialis und Flexor Digitorum Profundus sowie Palmaris Longus.",
+  "erklaerung": "Der M. extensor digitorum communis streckt die Finger und unterstützt die Streckung im Handgelenk. Gegenspieler sind die Fingerbeuger (oberflächlich und tief) und der Palmaris longus als Handgelenksbeuger. Die Extensores carpi radiales strecken das Handgelenk und sind daher Synergisten.",
   "prio": "normal"
  },
  {
@@ -654,7 +657,7 @@
   "kapitel": "5",
   "typ": "kurz",
   "frage": "Es kommt im Zuge einer Arbeitsplatzberatung ein 35jähriger Klient mit Rückenproblemen in der LWS und klassischer Rückwärtshaltung. Er sitzt die meiste Zeit des Tages am PC. Was könntest du machen bzw. raten? Nenne mindestens 3 Ansatzmöglichkeiten, davon mind. eine die Haltung betreffend.",
-  "antwortKurz": "Haltung: Körperwahrnehmung schulen und aktive Aufrichtung üben – Becken aufrichten, Brustbein heben, Scheitel Richtung Decke, Kopf über dem Brustkorb.\nArbeitsplatz: ergonomisch einrichten (Sesselhöhe, Bildschirm auf Augenhöhe, Tisch, Unterarme abgelegt).\nBewegung im Alltag: regelmäßige Pausen, Positionswechsel, dynamisch sitzen, zwischendurch aufstehen.\nTraining: Dehnen für sitzende Berufe (statisch 10–15 Sek., 2–3 Serien, 2–3×/Woche), Kräftigung von Rumpf und Rückenstreckern, Ausdauertraining.",
+  "antwortKurz": "• Sitzpositionen wechseln – unterschiedliche Sitzmöglichkeiten nutzen\n• Telefonate im Gehen/Stehen führen\n• Position des Laptops optimieren, um eine aufrechte Körperhaltung zu erzielen\n• Bewegungsangebote in der Freizeit\n• Pausen während der Arbeitszeit mit Dehnen und Strecken\n• ev. kurze Spaziergänge in der Mittagspause\n• ev. Yoga\n• ev. Balancekissen als Sitzkissen",
   "erklaerung": "Rückwärtshaltung: Rücken nach hinten geschoben, Rundrücken, Becken, Kopf und Schultern nach vorne; Folge u. a. vermehrte Belastung der LWS (Skript S. 83). Dehnempfehlung für einseitig belastete, sitzende Menschen: Skript S. 130. Weitere sinnvolle Ideen zählen ebenfalls.",
   "seite": 83,
   "prio": "normal"
@@ -684,9 +687,9 @@
   "kapitel": "5",
   "typ": "kurz",
   "frage": "Eine ältere Patientin mit Parkinson und Retropulsionstendenz (Tendenz nach rückwärts zu fallen) würde gerne wieder einmal im freien Stehen sicher in der Küche etwas kochen können. Überlege dir eine Übung für die Patientin um die posturale Kontrolle zu trainieren.",
-  "hinweis": "Steht nicht im Skript – Antwort aus ergotherapeutischem Fachwissen.",
-  "antwortKurz": "Beispiel: Stand an der Küchenarbeitsfläche (Sicherheit vorne, Therapeutin dahinter). Die Patientin verlagert das Gewicht bewusst nach vorne auf die Vorfüße und greift nach Gegenständen vorne und seitlich (Topf, Kochlöffel, Gewürz). Steigerung: Hände von der Arbeitsfläche lösen, Schrittstellung mit großem Schritt nach hinten als Schutzschritt üben, nach oben und zur Seite greifen, dabei umrühren (Dual-Task).",
-  "erklaerung": "Körperschwerpunkt nach vorne über die Unterstützungsfläche bringen, die Unterstützungsfläche gezielt vergrößern (Schrittstellung) und posturale Kontrolle in der echten Alltagssituation üben – motorisches Lernen ist zielbezogen und alltagsnah am wirksamsten.",
+  "hinweis": "Steht nicht im Skript – Antwort aus den Buddy-Antworten (Beispiel aus dem Video im Unterricht).",
+  "antwortKurz": "• Gangbild analysieren\n• Auf adäquate Aufrichtung achten\n• Große und kleine Schritte gehen üben\nBeispiel aus dem Video: Gesichert durch ein Tuch lehnt sich die Person über den Schwerpunkt hinaus knapp über die Stabilitätsgrenze nach hinten und kommt dann wieder zurück zum sicheren Stand.",
+  "erklaerung": "Posturale Kontrolle wird an der Stabilitätsgrenze trainiert: Bei Retropulsion übt die Patientin gesichert, den Körperschwerpunkt knapp über die Grenze nach hinten zu bringen und selbst wieder in den sicheren Stand zurückzufinden.",
   "prio": "normal"
  },
  {
@@ -731,10 +734,11 @@
    "Es liegt ein unterschwelliger Reiz vor: komplexere Übung wählen."
   ],
   "richtig": [
-   1
+   1,
+   3
   ],
-  "antwortKurz": "Es liegt ein unterschwelliger Reiz vor: 2. oder 3. Serie an Wiederholungen oder stärkerer Reiz, z. B. mehr Gewicht.",
-  "erklaerung": "Reizstufenregel: unterschwellig = keine Wirkung, schwach überschwellig = funktionserhaltend, stark überschwellig = Anpassung, zu stark = schädigend. Prinzip der ansteigenden Belastung: Ist eine Übung nicht mehr anstrengend (Sättigung), muss gesteigert werden – allmählich, über Reizintensität, Reizumfang usw.",
+  "antwortKurz": "Es liegt ein unterschwelliger Reiz vor: 2. oder 3. Serie an Wiederholungen oder stärkerer Reiz, z. B. mehr Gewicht – oder eine komplexere Übung wählen.",
+  "erklaerung": "Reizstufenregel: unterschwellig = keine Wirkung, schwach überschwellig = funktionserhaltend, stark überschwellig = Anpassung, zu stark = schädigend. Prinzip der ansteigenden Belastung: Ist eine Übung nicht mehr anstrengend (Sättigung), muss gesteigert werden – allmählich, über Reizintensität, Reizumfang oder eine komplexere Übung.",
   "seite": 115,
   "prio": "normal"
  },

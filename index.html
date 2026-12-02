@@ -91,6 +91,23 @@
   .filter { display: flex; gap: 6px; }
   .filter button { padding: 5px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; color: var(--leise); }
   .filter button[aria-pressed="true"] { background: var(--rose); color: var(--himbeer-dunkel); border: 1px solid var(--rose-linie); }
+  #pdf { margin-left: auto; padding: 5px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; color: var(--himbeer-dunkel); border: 1px solid var(--linie); background: var(--karte); }
+  #pdf:hover { border-color: var(--himbeer); }
+  #druck { display: none; }
+  @media print {
+    .seite, dialog, .toast { display: none !important; }
+    body { background: #fff; }
+    #druck { display: block; font-size: 11pt; line-height: 1.45; color: #000; }
+    #druck h1 { font-size: 18pt; margin-bottom: 4pt; }
+    #druck h2 { font-size: 14pt; margin: 18pt 0 6pt; border-bottom: 1px solid #999; break-after: avoid; }
+    #druck ol { padding-left: 18pt; }
+    #druck ol > li { margin-bottom: 12pt; break-inside: avoid; }
+    #druck .d-frage { font-weight: 700; white-space: pre-line; }
+    #druck .d-antwort, #druck .d-erklaerung { white-space: pre-line; margin-top: 3pt; }
+    #druck .d-erklaerung, #druck .d-hinweis { color: #444; font-size: 10pt; }
+    #druck ul { list-style: none; padding-left: 0; margin-top: 3pt; }
+    #druck img { display: block; max-width: 60%; max-height: 220pt; margin: 4pt 0; }
+  }
   .kapitel-raster { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
   .kapitel { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--karte); border: 1px solid var(--linie); border-radius: 18px; padding: 10px 14px 12px; box-shadow: var(--schatten); transition: transform 0.15s, box-shadow 0.15s; }
   .kapitel:hover { transform: translateY(-2px); box-shadow: 0 8px 28px -4px rgba(225,73,107,0.12); }
@@ -268,6 +285,7 @@
     <section>
       <div class="abschnitt-kopf">
         <h2>Kapitel</h2>
+        <button type="button" id="pdf" title="Alle Fragen mit Antworten drucken oder als PDF sichern">📄 Alle Fragen als PDF</button>
         <div class="filter" role="group" aria-label="Kapitel filtern">
           <button type="button" data-filter="alle" aria-pressed="true">Alle</button>
           <button type="button" data-filter="wiederholen" aria-pressed="false">Wiederholen</button>
@@ -334,6 +352,7 @@
   <form method="dialog"><button class="melden">Abbrechen</button> <button type="button" class="melden" id="sim-reset" hidden>Ausschlüsse aufheben</button></form>
 </dialog>
 <div class="toast" id="toast" role="status"></div>
+<section id="druck"></section>
 
 <script>
 (function () {
@@ -797,6 +816,25 @@
       return id + " – " + (f ? f.frage : "?") + "\nNotiz: " + stand.gemeldet[id];
     }).join("\n\n");
     window.location.href = "mailto:?subject=" + encodeURIComponent("Prüfungsheldin – gemeldete Fragen") + "&body=" + encodeURIComponent(text);
+  });
+
+  document.getElementById("pdf").addEventListener("click", function () {
+    var bild = function (b) { return '<img src="pruefungen/' + esc(PRUEFUNG + "/" + b.src) + '" alt="' + esc(b.alt) + '">'; };
+    var druck = document.getElementById("druck");
+    druck.innerHTML = "<h1>" + esc(meta.titel) + "</h1><p>Fragenkatalog mit Antworten · " + fragen.length + " Fragen</p>" +
+      meta.gruppen.map(function (g) {
+        var liste = fragen.filter(function (f) { return gruppeVon(f) === g; });
+        return liste.length === 0 ? "" : "<h2>" + esc(g.nr + " " + g.titel) + "</h2><ol>" + liste.map(function (f) {
+          return "<li><div class=\"d-frage\">" + esc(f.frage) + "</div>" + (f.frageBild ? bild(f.frageBild) : "") +
+            (f.typ === "mc" ? "<ul>" + f.optionen.map(function (o, i) { return "<li>" + (f.richtig.indexOf(i) > -1 ? "✔ " : "☐ ") + esc(o) + "</li>"; }).join("") + "</ul>" : "") +
+            "<div class=\"d-antwort\"><b>Antwort:</b> " + esc(f.typ === "wf" ? (f.richtig ? "Richtig" : "Falsch") + (f.antwortKurz ? " – " + f.antwortKurz : "") : f.antwortKurz) + "</div>" +
+            (f.bilder || []).map(bild).join("") +
+            (f.erklaerung ? "<div class=\"d-erklaerung\">" + esc(f.erklaerung) + "</div>" : "") +
+            (f.hinweis ? "<div class=\"d-hinweis\">⚠ " + esc(f.hinweis) + "</div>" : "") + "</li>";
+        }).join("") + "</ol>";
+      }).join("");
+    Promise.all(Array.prototype.map.call(druck.querySelectorAll("img"), function (i) { return i.decode().catch(function () {}); }))
+      .then(function () { window.print(); });
   });
 
   function zurStart() { zeige("start"); zeichneStart(); }
