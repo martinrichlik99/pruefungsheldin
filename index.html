@@ -373,7 +373,6 @@
   var TAGESZIEL = 30;
   var RUNDE = 15;
   var GEMEISTERT = 3;
-  var SICHER = 4;
   var ABSTAND_TAGE = [0, 1, 2, 4];
   var TYP_NAME = { wf: "Richtig / Falsch", mc: "Ankreuzen", kurz: "Kurze Antwort", lueckentext: "Lückentext" };
 
@@ -447,10 +446,9 @@
   function istFehler(f) { var s = status(f); return !!s && s.stufe === 0; }
   function istFaellig(f) { var s = status(f); return !!s && s.stufe < GEMEISTERT && s.faellig <= tag(); }
 
-  function sicherGewusst(f) { var s = status(f); return !!s && s.richtig >= SICHER && s.stufe > 0; }
   function ausgeschlossen(f) { return !!stand.ausgeschlossen[f.id]; }
   function simulationsPool() {
-    return fragen.filter(function (f) { return f.prio !== "niedrig" && !ausgeschlossen(f) && !sicherGewusst(f); });
+    return fragen.filter(function (f) { return f.prio !== "niedrig" && !ausgeschlossen(f); });
   }
 
   function gruppeVon(f, gruppen) {
@@ -784,8 +782,7 @@
   document.getElementById("jetzt-lernen").addEventListener("click", function () { starte("smart"); });
   function zeichneSimInfo() {
     var manuell = fragen.filter(ausgeschlossen).length;
-    var auto = fragen.filter(function (f) { return !ausgeschlossen(f) && f.prio !== "niedrig" && sicherGewusst(f); }).length;
-    document.getElementById("sim-info").textContent = simulationsPool().length + " Fragen im Pool · " + auto + " schon " + SICHER + "× richtig (raus) · " + manuell + " von dir ausgeschlossen";
+    document.getElementById("sim-info").textContent = simulationsPool().length + " Fragen im Pool · " + manuell + " von dir ausgeschlossen";
     document.getElementById("sim-reset").hidden = manuell === 0;
   }
   document.getElementById("simulation").addEventListener("click", function () { zeichneSimInfo(); document.getElementById("sim-dialog").showModal(); });
