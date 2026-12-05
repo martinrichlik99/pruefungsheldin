@@ -1,0 +1,108 @@
+{
+  "id": "hygiene",
+  "titel": "Hygiene",
+  "kurz": "HYGIENE",
+  "datum": "",
+  "aktiv": true,
+  "form": "Fragenkomplex Physio-/Ergotherapie wörtlich übernommen, Antworten aus der Vorlesung (J. Rechenmacher), abgeglichen mit Kollegin und Buddys",
+  "kapitel": [
+    {
+      "nr": "1",
+      "titel": "Umwelthygiene"
+    },
+    {
+      "nr": "2",
+      "titel": "Infektionslehre & Immunsystem"
+    },
+    {
+      "nr": "3",
+      "titel": "Flora, Desinfektion & Händehygiene"
+    },
+    {
+      "nr": "4",
+      "titel": "Berufskleidung & PSA"
+    },
+    {
+      "nr": "5",
+      "titel": "Praxis & Therapiematerialien"
+    },
+    {
+      "nr": "6",
+      "titel": "Wunden & Drainagen"
+    },
+    {
+      "nr": "7",
+      "titel": "Bakterien & Viren"
+    },
+    {
+      "nr": "8",
+      "titel": "Pilze, Prionen & Parasiten"
+    }
+  ],
+  "gruppen": [
+    {
+      "nr": "1",
+      "titel": "Umwelthygiene",
+      "thema": "Klima, Badewasser, Abfall",
+      "praefix": [
+        "1"
+      ]
+    },
+    {
+      "nr": "2",
+      "titel": "Infektionslehre & Immunsystem",
+      "thema": "Infektionskette, Übertragung, Immunisierung, nosokomiale Infektionen",
+      "praefix": [
+        "2"
+      ]
+    },
+    {
+      "nr": "3",
+      "titel": "Flora, Desinfektion & Händehygiene",
+      "thema": "Reinigung, Desinfektion, Sterilisation, 5 Momente, Flächen",
+      "praefix": [
+        "3"
+      ]
+    },
+    {
+      "nr": "4",
+      "titel": "Berufskleidung & PSA",
+      "thema": "Kleidung, Schutzausrüstung, Gesetze",
+      "praefix": [
+        "4"
+      ]
+    },
+    {
+      "nr": "5",
+      "titel": "Praxis & Therapiematerialien",
+      "thema": "Hygieneregeln Ergo/Physio, Lebensmittel, Material",
+      "praefix": [
+        "5"
+      ]
+    },
+    {
+      "nr": "6",
+      "titel": "Wunden & Drainagen",
+      "thema": "Wundarten, Drainagearten, Umgang",
+      "praefix": [
+        "6"
+      ]
+    },
+    {
+      "nr": "7",
+      "titel": "Bakterien & Viren",
+      "thema": "Aufbau, Vermehrung, Klassifikation, Resistenz",
+      "praefix": [
+        "7"
+      ]
+    },
+    {
+      "nr": "8",
+      "titel": "Pilze, Prionen & Parasiten",
+      "thema": "Pilze, Prionen, Protozoen, Helminthen",
+      "praefix": [
+        "8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+[
+ {
+  "id": "hyg-01",
+  "kapitel": "1",
+  "typ": "kurz",
+  "frage": "Welche direkten und indirekten Auswirkungen bringt der Klimawandel für die Gesundheit mit sich?",
+  "hinweis": "Die Folie trennt nicht ausdrücklich in direkt/indirekt – die Zuordnung ist eine Lernhilfe. Die Buddys nennen zusätzlich Unwetter, Ernteausfälle und psychische Belastung (nicht in der Vorlesung).",
+  "antwortKurz": "Direkt:\n- Hitzebedingte Beschwerden: Herz-Kreislauf-Erkrankungen, Atemwegserkrankungen, Erschöpfungszustände – besonders bei Kindern, älteren und geschwächten Menschen\n- Wärmeinseleffekt: Städte sind besonders stark von Hitze betroffen\nIndirekt:\n- Infektionskrankheiten breiten sich aus (z. B. West-Nil-Virus künftig auch in Österreich)\n- Wasserknappheit durch Hitze (Trinkwasser, Energieversorgung)",
+  "erklaerung": "Merksatz: direkt = Hitze trifft den Körper selbst; indirekt = Klima verändert Erreger, Überträger und Wasser. Luftverschmutzung (Emission/Immission) verschlechtert zusätzlich Asthma und COPD.",
+  "seite": 7,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-02",
+  "kapitel": "1",
+  "typ": "kurz",
+  "frage": "Welche Indikatorkeime weisen auf eine mögliche fäkale Verschmutzung des Badewassers hin?",
+  "antwortKurz": "- Escherichia coli (E. coli)\n- Intestinale Enterokokken",
+  "erklaerung": "Weitere Parameter für die Badewasserqualität sind Sichttiefe und Wassertemperatur. Überwacht wird von den Bezirksverwaltungsbehörden, in NÖ untersucht die AGES.",
+  "seite": 14,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-03",
+  "kapitel": "1",
+  "typ": "kurz",
+  "frage": "Welche Hygienemaßnahmen sind bei Stationsbadewannen unbedingt erforderlich",
+  "antwortKurz": "- Regelmäßige technische Überprüfung\n- Reinigung und Desinfektion nach jedem Badegang",
+  "erklaerung": "Warum: Stationsbadewannen haben Einbauten/Vormischsysteme (Keimrisiko) und werden von infektanfälligen Menschen genutzt. Für Therapiewannen gilt dasselbe – zusätzlich vor dem Einlassen das Restwasser ablaufen lassen, weil es stark verkeimen kann.",
+  "seite": 16,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-04",
+  "kapitel": "1",
+  "typ": "kurz",
+  "frage": "Welche Abfallkategorien gemäß ÖNORM S 2104:2020-04-01 gibt? Erklären sie diese.",
+  "antwortKurz": "1. Kategorie I – Gefährlicher Spitalsabfall: Abfälle mit gefährlichen Erregern (Polio, Tuberkulose, Typhus, Creutzfeldt-Jakob), mikrobiologische Kulturen Risikoklasse 2 (nicht desinfiziert), Körperteile/Organabfälle → Einmalgebinde gewaltfest verschlossen, begleitscheinpflichtig, Verbrennung\n2. Kategorie II – Nicht gefährlicher Spitalsabfall: Wund- und Gipsverbände, Stuhlwindeln, Einmalwäsche, Tupfer, Handschuhe (auch mit Blut kontaminiert), Kanülen in sicheren Kleingebinden, nicht entleerte Nassabfälle (Absaugbeutel, Blutkonserven) → farblich gekennzeichnete Säcke, sicher verschlossen, Verbrennung, NICHT begleitscheinpflichtig\n3. Sonstige gefährliche Abfälle: Zytostatika, Botox, Altmedikamente, Lösungsmittel, Laborchemikalien, Fieberthermometer, Batterien, Leuchtstoffröhren, Werkstättenabfälle → getrennt sammeln, kennzeichnen, befugter Entsorger, begleitscheinpflichtig\n4. Siedlungsabfälle (hausmüllartig): aus Verwaltung, Schule, Wohnbereich → Standardsäcke, normale Container, großteils Verbrennung\n5. Altstoffe: Papier, Karton, Glas, Metall, Kunststoffverpackungen, Kompostierbares → getrennt sammeln, Wiederverwertung",
+  "erklaerung": "Typische Prüfungsfalle: Blutige Verbände und Handschuhe sind trotz Blut nur Kategorie II. Begleitscheinpflichtig sind Kategorie I und die sonstigen gefährlichen Abfälle. Rechtsgrundlage ist das Abfallwirtschaftsgesetz (AWG).",
+  "seite": 20,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-05",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Nennen und erklären sie die unterschiedlichen Arten von Infektionen.",
+  "antwortKurz": "- Symptomatische Infektion: typische Krankheitszeichen wie Fieber, Husten, Schmerzen\n- Asymptomatische Infektion: keine erkennbaren Symptome, die Person kann aber andere anstecken\n- Stumme Infektion (stille Feiung): der Körper bildet Immunität, ohne dass die Krankheit ausbricht",
+  "erklaerung": "Infektion = Ansteckung mit einem Erreger (Bakterien, Viren, Pilze, Parasiten), der sich im Körper vermehrt, ausbreitet oder Organe befällt. Unterschied asymptomatisch/stumm: bei der stillen Feiung bleibt danach Schutz zurück.",
+  "seite": 26,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-06",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Erklären Sie die Infektionskette",
+  "hinweis": "Die Buddys beschreiben eine 5-gliedrige Kette (Quelle, Austrittsstelle, Übertragungsweg, Eintrittspforte, empfänglicher Wirt). Das ist Lehrbuchwissen, in der Vorlesung kommen aber nur die 3 Glieder vor.",
+  "antwortKurz": "Die Infektionskette beschreibt den Weg des Erregers – laut Vorlesung 3 Glieder:\n1. Infektionsquelle: Ursprungsort der Erreger (endogen oder exogen)\n2. Infektionsweg (Übertragungsweg): wie die Erreger von der Quelle zum Empfänger gelangen\n3. Infektionsziel (Infektionsempfänger): der Organismus, der die Erreger aufnimmt – im Krankenhaus meist der Mensch\nOb daraus eine Erkrankung wird, hängt ab von Erregerdosis, Pathogenität, Immunsystem und Vorerkrankungen.",
+  "erklaerung": "Unterbrechen kann man die Kette an jedem Glied: Quellenisolierung (Quelle), Material- und Händedesinfektion (Weg – Händedesinfektion verhindert ca. 30 % der Infektionen), Schutzisolierung z. B. nach Chemo (Empfänger). Beispiel Pest: Wirt = Rattenfloh, Überträger = Ratte, Empfänger = Mensch.",
+  "seite": 28,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-07",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Welche Infektionsquellen unterscheidet man?",
+  "antwortKurz": "- Endogene Infektionsquelle: Erreger aus der körpereigenen Flora (z. B. Darm, Haut) – machen bei geschwächtem Immunsystem krank\n- Exogene Infektionsquelle: Erreger aus der Umwelt (z. B. Kontakt mit anderen Menschen, kontaminierte Oberflächen)",
+  "erklaerung": "Merkhilfe: endo = innen (eigene Keime), exo = außen (fremde Keime).",
+  "seite": 29,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-08",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Welche Formen der Infektionsübertragung gibt es?",
+  "hinweis": "Die Buddys nennen nur direkt/indirekt; die 7 typischen Wege stehen auf der Folie und sind hier ergänzt.",
+  "antwortKurz": "- Direkt: ohne Zwischenträger (z. B. Hautkontakt, Tröpfchen)\n- Indirekt: über Gegenstände, Wasser, Lebensmittel\nTypische Übertragungswege:\n- Tröpfcheninfektion (Aerosole beim Husten/Niesen)\n- Kontakt-/Schmierinfektion (kontaminierte Oberflächen)\n- Vektorübertragung (Mücken, Zecken)\n- Fäkal-orale Infektion (verunreinigtes Wasser/Lebensmittel)\n- Parenterale Infektion (über Blut: Injektionen, Verletzungen)\n- Inhalationsinfektion (über die Atemwege)\n- Sexuelle Übertragung",
+  "erklaerung": "Für die Praxis am wichtigsten ist die Kontakt-/Schmierinfektion über die Hände – darum ist Händedesinfektion die Basismaßnahme.",
+  "seite": 31,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-09",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Beschreiben Sie das angeborene Immunsystem (unspezifische Abwehr) und das erworbene Immunsystem (spezifische Abwehr)",
+  "antwortKurz": "Angeboren (unspezifisch):\n- schnell (Minuten bis Stunden), reagiert gleichartig auf alle Erreger, kein Gedächtnis\n- Ziel: Eindringen und Ausbreitung verhindern\n- Barrieren: Haut, Schleimhäute, Magensäure, Tränen, Schleim, Urin, Flimmerhärchen, Darmperistaltik\n- Zellulär: Fresszellen (Phagozyten), Granulozyten, natürliche Killerzellen\n- Humoral: Komplementsystem, Zytokine\n- Entzündungsreaktion: Rötung, Schwellung, Wärme, Schmerz, ggf. Fieber\nErworben (spezifisch):\n- langsamer (Tage), gezielt gegen bestimmte Erreger, mit Gedächtnis\n- Ziel: gezielte Zerstörung und Aufbau von Immunität\n- T-Lymphozyten (Bildung im Knochenmark, Reifung im Thymus): T-Helfer-, T-Killer-, T-Gedächtniszellen\n- B-Lymphozyten (Knochenmark): Plasmazellen bilden Antikörper, B-Gedächtniszellen",
+  "erklaerung": "Antikörper binden nach dem Schlüssel-Schloss-Prinzip: Neutralisation, Opsonierung (Markierung für Fresszellen), Aktivierung des Komplementsystems. Zusammenspiel: das angeborene System reagiert sofort und aktiviert über Antigenpräsentation das spezifische System.",
+  "seite": 37,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-10",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Beschreiben Sie die aktive und passive Immunisierung, gehen Sie dabei näher auf die jeweiligen Vor- und Nachteile ein",
+  "hinweis": "Der Nachteil der aktiven Impfung (langsamer Schutzaufbau) steht nicht wörtlich auf der Folie, sondern ergibt sich aus dem Wirkungseintritt.",
+  "antwortKurz": "Aktive Immunisierung (Impfung):\n- Antigen wird zugeführt → Körper bildet selbst Antikörper und Gedächtniszellen\n- Lebendimpfstoffe (Masern, Mumps, Röteln), Totimpfstoffe (Tetanus, Keuchhusten), genbasierte Impfstoffe (mRNA/Vektor, z. B. COVID-19)\n- Wirkung nach Tagen bis Wochen, Schutz mehrere Jahre bis lebenslang\n- Vorteil: Langzeitschutz, Gedächtniszellen → schnelle Abwehr bei erneutem Kontakt\n- Nachteil: Schutz baut sich erst langsam auf\nPassive Immunisierung:\n- fertige Antikörper werden zugeführt (Rekonvaleszentenplasma, tierisches Serum z. B. Pferd, monoklonale Antikörper)\n- Einsatz: postexpositionell (Tollwut, Tetanus), Immungeschwächte, Nestschutz über Plazenta/Muttermilch\n- Vorteil: sofortiger Schutz, keine eigene Immunantwort nötig\n- Nachteil: kurz (Tage bis wenige Monate), kein Langzeitschutz, keine Gedächtniszellen, bei neuem Risiko wiederholte Gaben nötig",
+  "erklaerung": "Simultanimpfung (z. B. Tetanus): beides kombiniert – Sofortschutz durch Antikörper plus Langzeitschutz durch aktive Impfung. In der Vorlesung ausdrücklich als Prüfungsthema markiert.",
+  "seite": 43,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-11",
+  "kapitel": "2",
+  "typ": "kurz",
+  "frage": "Welche schwerwiegenden Komplikationen können nosokomiale Infektionen verursachen und welche Risikogruppen sind besonders gefährdet?",
+  "hinweis": "Bei den Buddys steht „Hochbegabte“ – richtig ist „Hochbetagte“ (sehr alte Menschen).",
+  "antwortKurz": "Komplikationen:\n- Harnwegsinfektionen (v. a. bei Kathetern)\n- Beatmungsassoziierte Pneumonien\n- Postoperative Wundinfektionen\n- Sepsis\n- Antibiotika-assoziierte Durchfälle (C. difficile)\nRisikogruppen:\n- Immungeschwächte (z. B. Krebspatienten, Transplantierte)\n- Intensivpatienten\n- Frühgeborene und Hochbetagte\n- Patienten mit Kathetern, Drainagen oder Beatmung\n- Langzeitpflegebedürftige",
+  "erklaerung": "Nosokomial = im Krankenhaus erworben. Folgen: längerer Aufenthalt, höhere Morbidität und Mortalität. Häufige Erreger: MRSA, VRE, MRGN, Pseudomonas, Acinetobacter, C. difficile.",
+  "seite": 52,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-12",
+  "kapitel": "3",
+  "typ": "kurz",
+  "frage": "Erklären Sie den Unterschied zwischen Residenter und Transienter Flora",
+  "antwortKurz": "Residente Flora:\n- besiedelt den Körper dauerhaft (eigene Körperflora)\n- schützt vor Krankheitserregern (Kolonisationsresistenz), hilft bei Verdauung und Vitaminbildung, stimuliert das Immunsystem\n- Zusammensetzung abhängig von Alter, Ernährung, Hormonstatus, Körperregion\nTransiente Flora:\n- besiedelt nur vorübergehend (aus Umwelt/von anderen Menschen)\n- wird meist von der residenten Flora oder dem Immunsystem verdrängt\n- kann bei Immunsuppression oder Antibiotikatherapie krank machen",
+  "erklaerung": "Praxis: Die Händedesinfektion zielt vor allem auf die transiente Flora – das sind die Keime, die wir von Patient zu Patient tragen.",
+  "seite": 55,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-13",
+  "kapitel": "3",
+  "typ": "kurz",
+  "frage": "Erklären Sie die Begriffe Reinigung, Desinfektion und Sterilisation",
+  "hinweis": "Kollegin und Buddys nennen für die Desinfektion eine Keimreduktion um den Faktor 10⁵ (Kollegin für Sterilisation 10⁶) – diese Zahlen stehen nicht auf den Folien.",
+  "antwortKurz": "- Reinigung: Entfernen sichtbarer Verschmutzung (Blut, Sekrete, Staub) von Oberflächen und Instrumenten\n- Desinfektion: gezielte Reduktion von Mikroorganismen auf ein Maß, das keine Infektion mehr überträgt\n  Verfahren: physikalisch (Heißwasser 90 °C/10 Min., Dampf, UV), chemisch (Alkohol, Aldehyde, Peroxide – wischen, tauchen, sprühen), chemisch-thermisch (Reinigungs- und Desinfektionsautomaten)\n- Sterilisation: vollständige Abtötung oder Entfernung ALLER vermehrungsfähigen Mikroorganismen inkl. Sporen\n  Verfahren: Heißluft 160 °C/2 Std. oder 180 °C/30 Min., Dampf im Autoklaven 121 °C/20 Min. oder 134 °C/5 Min., Gas (Ethylenoxid), Strahlen, Filtration",
+  "erklaerung": "Steigerung: Reinigung → Desinfektion → Sterilisation. Wirkungsspektrum von Desinfektionsmitteln: bakterizid (tötet), bakteriostatisch (hemmt), fungizid, fungistatisch, viruzid (alle Viren) bzw. begrenzt viruzid (nur behüllte), sporizid.",
+  "seite": 57,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-14",
+  "kapitel": "3",
+  "typ": "kurz",
+  "frage": "Nennen Sie die Indikationen für eine hygienische Händedesinfektion",
+  "antwortKurz": "Vor und nach:\n- Injektionen, Punktionen, Katheteranlagen\n- Verbandwechsel und Medikamentengabe\n- Pflegemaßnahmen/Manipulation an Kathetern, Drainagen, Inhalationsgeräten\n- Kontakt mit immunsupprimierten Patienten\n- Betreten von Reinraumbereichen (OP, ZSVA, Neonatologie)\n- Betreten und Verlassen von Isoliereinheiten\nNach:\n- Kontakt mit infektiösen Patienten oder infektiösem Material (Blut, Sekrete, Ausscheidungen)\n- unreinen Tätigkeiten (Bettwäschewechsel, Abfallentsorgung)\n- Ablegen kontaminierter oder beschädigter Handschuhe",
+  "erklaerung": "Grundregel: nach jeder Maßnahme mit Kontaminationsrisiko. Mittel der Wahl ist alkoholisches Händedesinfektionsmittel, Einwirkzeit genau einhalten. Desinfektion ist dem Händewaschen überlegen – Ausnahme Sporenbildner (z. B. C. difficile): waschen UND desinfizieren.",
+  "seite": 64,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-15",
+  "kapitel": "3",
+  "typ": "kurz",
+  "frage": "Beschreiben Sie die 5 Momente der Händehygiene (Nach WHO)",
+  "antwortKurz": "1. Vor dem Patientenkontakt – schützt den Patienten vor Keimen des Personals\n2. Vor aseptischen Tätigkeiten (z. B. Verbandwechsel, Injektion) – schützt vor Keimen in sterilen Körperbereichen\n3. Nach Kontakt mit potenziell infektiösem Material (Körperflüssigkeiten, Schleimhäute, Wunden, z. B. Harn, Katheter)\n4. Nach dem Patientenkontakt – schützt mich und andere Patienten\n5. Nach Kontakt mit der unmittelbaren Patientenumgebung (Bett, Nachttisch, Hilfsmaterial) – auch ohne den Patienten berührt zu haben",
+  "erklaerung": "Merkhilfe: 2× VOR (Kontakt, aseptisch), 3× NACH (Material, Patient, Umgebung). In der Vorlesung als „ganz ganz wichtig“ markiert. Sind die Finger sichtbar verschmutzt: zuerst waschen, abtrocknen, dann desinfizieren.",
+  "seite": 63,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-16",
+  "kapitel": "3",
+  "typ": "kurz",
+  "frage": "Welche Hygieneregeln gelten in Bezug auf die Unterarme?",
+  "hinweis": "Die Buddys nennen zusätzlich kurze Nägel, Nagellack, Hautpflege und „Unterarme frei von Kleidung“. Auf der Folie „Hygieneregeln“ stehen nur die drei Punkte oben – so auch bei der Kollegin.",
+  "antwortKurz": "- An Händen und Unterarmen keine Schmuckstücke, Uhren, Ringe – auch keine Piercings\n- Keine künstlichen Fingernägel (Ausbrüche von Krankenhausinfektionen, z. B. Serratia marcescens)\n- Auch Eheringe erhöhen nachweislich die Perforationsrate von OP-Handschuhen",
+  "erklaerung": "Ziel: keine Keimnischen und eine wirksame Händedesinfektion bis zum Handgelenk. Passend dazu aus anderen Folien: Nägel kurz und sauber, kein Nagellack (chirurgische Händedesinfektion), regelmäßige Hautpflege (Schutzmaßnahmen).",
+  "seite": 67,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-17",
+  "kapitel": "3",
+  "typ": "kurz",
+  "frage": "Wann sind Schutzhandschuhe zu tragen?",
+  "antwortKurz": "Bei vorhersehbarem oder wahrscheinlichem Kontakt mit Krankheitserregern sowie bei möglicher Kontamination mit Körperausscheidungen, Sekreten, Exkreten oder Blut.\nBeispiele:\n- Pflege inkontinenter Patienten\n- Umgang mit Beatmungsschläuchen, endotracheales Absaugen, Tracheostomapflege\n- Entsorgung von Sekreten, Exkreten, Erbrochenem\n- Blutentnahme, Verbandwechsel, Drainagen\n- Kontakt mit kontaminierten Materialien (z. B. Stomabeutel)",
+  "erklaerung": "Handschuhe ersetzen die Händedesinfektion nicht: nach dem Ausziehen Hände desinfizieren.",
+  "seite": 65,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-18",
+  "kapitel": "3",
+  "typ": "kurz",
+  "frage": "Erklären Sie die Arten der Flächendesinfektion (einstufiges Verfahren)",
+  "antwortKurz": "1. Flächendesinfektion: reines Desinfektionsmittel ohne Reinigungswirkung – nur auf sauberen, nicht sichtbar verschmutzten Flächen. Einsatz: Arbeitsflächen in Behandlungsräumen, Medikamentenvorbereitung, Flächen zum Aufziehen von Spritzen/Infusionen\n2. Desinfizierende Flächenreinigung: Reinigen und Desinfizieren in einem Arbeitsgang mit Kombinationsprodukten. Einsatz: Patientenumgebung (Nachttisch, Bett, Infusionsständer), Geräte mit Patientenkontakt, möglicherweise kontaminierte Flächen",
+  "erklaerung": "Zusätzlich gibt es die gezielte Flächendesinfektion mit erweitertem Wirkspektrum (tuberkulozid, sporizid, fungizid, viruzid – z. B. Isolierzimmer, Ausbruch) und die Schlussdesinfektion nach Entlassung infektiöser Patienten.",
+  "seite": 73,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-19",
+  "kapitel": "3",
+  "typ": "kurz",
+  "frage": "Wie hat die Desinfektion von Flächen nach sichtbarer Verunreinigung zu erfolgen?",
+  "antwortKurz": "Zweistufiges Verfahren:\n1. Verunreinigung sofort mechanisch mit Einmalmaterial entfernen – OHNE Desinfektionsmittel\n2. Danach die Fläche mit einem geeigneten Mittel desinfizieren",
+  "erklaerung": "Warum zuerst ohne Mittel? Desinfektionsmittel würden das Eiweiß (Blut, Sekret) fixieren – die Keime darunter wären geschützt.",
+  "seite": 77,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-20",
+  "kapitel": "4",
+  "typ": "kurz",
+  "frage": "Welche hygienischen Anforderungen gelten grundsätzlich für Berufskleidung (allgemeine Grundsätze, Trennung von Kleidung, Pflege und Reinigung)?",
+  "hinweis": "Die Schuhe stehen auf der Folie, fehlen aber bei Kollegin und Buddys.",
+  "antwortKurz": "Allgemeine Grundsätze:\n- sauber, funktionell, hygienisch einwandfrei – keine Privatkleidung im Behandlungsbereich\n- täglicher Wechsel und Wechsel nach Kontamination\n- Schuhe geschlossen, rutschfest, leicht zu reinigen\nTrennung:\n- Arbeits- und Privatkleidung räumlich getrennt lagern\n- Reinwäsche staubfrei lagern (geschlossene Schränke)\n- Schmutzwäsche separat sammeln und lagern\nPflege und Reinigung:\n- desinfizierend waschen, mindestens 80 °C, danach vollständig trocknen\n- Öffnungsbereich der Waschmaschine vor Entnahme der Reinwäsche desinfizieren",
+  "erklaerung": "Persönliche Hygiene des therapeutischen Personals soll die Übertragung von Erregern verhindern – die Kleidung ist dabei ein möglicher Überträger.",
+  "seite": 133,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-21",
+  "kapitel": "4",
+  "typ": "kurz",
+  "frage": "Was versteht man unter PSA, welche Bestandteile kennen Sie?",
+  "antwortKurz": "PSA = Persönliche Schutzausrüstung, wird ZUSÄTZLICH zur Berufskleidung getragen, wenn ein erhöhtes Risiko besteht (z. B. Kontakt mit Körperflüssigkeiten oder infektiösen Patient*innen).\nBestandteile:\n- Schutzkittel (flüssigkeitsabweisend, langärmelig)\n- Handschuhe\n- Mund-Nasen-Schutz / FFP2-Maske (je nach Infektionsrisiko, z. B. COVID-19, Influenza)\n- Haarschutz (invasive Eingriffe, OP)\n- Schürzen (bei starkem Flüssigkeitskontakt)",
+  "erklaerung": "Berufskleidung = Alltag, PSA = Zusatzschutz bei erhöhtem Risiko.",
+  "seite": 134,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-22",
+  "kapitel": "4",
+  "typ": "kurz",
+  "frage": "Bennen Sie die gesetzlichen Regelungen zur PSA",
+  "hinweis": "Die Buddys schreiben „PSA-Verordnung (EU 2016/425)“ und „Biostoffverordnung“ – das sind EU- bzw. deutsche Begriffe. In der Vorlesung heißen sie PSA-V und VbA.",
+  "antwortKurz": "- PSA-Verordnung (PSA-V): regelt, wann und wie PSA bereitzustellen und zu verwenden ist\n- ArbeitnehmerInnenschutzgesetz (ASchG): Pflicht zur Gefahrenevaluierung und zum Gesundheitsschutz am Arbeitsplatz\n- Verordnung biologische Arbeitsstoffe (VbA): bei Kontakt mit Körperflüssigkeiten bzw. biologischen Arbeitsstoffen",
+  "erklaerung": "Besonders bei eigener Praxis zu beachten. Der Arbeitgeber muss PSA bereitstellen, Arbeitnehmer müssen sie vorschriftsmäßig tragen.",
+  "seite": 135,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-23",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Welche allgemein gültigen Hygieneregeln sind in der physiotherapeutischen Praxis einzuhalten? (Frage spezifisch nur für die Physiotherapie)",
+  "hinweis": "Nur Physiotherapie – darum nicht in der Prüfungssimulation. Die Buddys haben diese Frage nicht beantwortet.",
+  "antwortKurz": "- Basishygiene einhalten, Hygieneplan erstellen und aushängen\n- Desinfektionsmittel laut ÖGHMP-/VAH-Liste, Einwirkzeiten einhalten, Spender gut erreichbar\n- Vor jeder Behandlung hygienische Händedesinfektion (5 Momente); Waschen ersetzt sie nicht\n- Oberflächen (Matten, Liegen) leicht zu reinigen und zu desinfizieren\n- Massageöl/Kontaktgel ohne Handkontakt entnehmen\n- Elektroden, Schallköpfe nach jedem Hautkontakt desinfizieren\n- Schwer zu reinigendes Material (Knetmasse, Therabänder): Händedesinfektion der Patient*innen, Einmalhandschuhe oder eigenes Material\n- Fango/Moor: Wärmebäder bzw. Masse regelmäßig auf 85 °C/10 Min. erhitzen\n- Wäsche, Schwämme, Tücher bei mind. 80 °C waschen; Rein- und Schmutzwäsche getrennt lagern",
+  "erklaerung": "Nur für Physiotherapie relevant. Die Folien „Therapeutische Praxis“ gelten für beide Berufe; die Physio-Details stammen aus der Zusammenfassung der Kollegin.",
+  "seite": 137,
+  "prio": "niedrig"
+ },
+ {
+  "id": "hyg-24",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Welche allgemein gültigen Hygieneregeln sind in der ergotherapeutischen Praxis einzuhalten? (Frage spezifisch nur für die Ergotherapie)",
+  "hinweis": "Die Buddy-Antwort ist allgemein gehalten (5 Momente, Kleidung, PSA …) und enthält Punkte, die nicht in der Vorlesung stehen (z. B. „Wundschutzpflaster“). Die Kollegin folgt der Vorlesung.",
+  "antwortKurz": "- Basishygiene einhalten, Hygieneplan erstellen (Mittel namentlich angeführt)\n- Zugelassene Desinfektionsmittel (ÖGHMP/VAH), Einwirkzeiten einhalten, Spender in jedem Therapieraum\n- Vor jeder Behandlung hygienische Händedesinfektion (5 Momente); auch Klient*innen auf Händehygiene achten lassen\n- Kein Schmuck, keine künstlichen Nägel; Räume mit Bodenarbeit nur mit Hausschuhen/Socken\n- Therapiematerial bei sichtbarer Verschmutzung reinigen, bei Kontamination desinfizieren, mind. 2× jährlich grundreinigen\n- Massageöl/Kontaktgel nur hygienisch aus Flaschen/Tuben entnehmen\n- Vor schwer zu reinigendem Material (Reis, Knetmasse) Händedesinfektion; nicht desinfizierbares kontaminiertes Material austauschen\n- Hydrokollatoren: Wasser auf 70 °C, wöchentlich wechseln und desinfizieren\n- Paraffinbäder: nur bei intakter Haut, Paraffin nach Gebrauch verwerfen, alle 6 Monate komplett reinigen und desinfizieren\n- Wäsche bei mind. 80 °C waschen, Rein- und Schmutzwäsche getrennt lagern\n- Handwaschplatz mit ellbogenbedienbaren Spendern und Einmalhandtüchern",
+  "erklaerung": "Die Zahlen (2× jährlich, 70 °C wöchentlich, Paraffin alle 6 Monate) kommen so in der Vorlesung vor – gut für Ankreuzfragen.",
+  "seite": 137,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-25",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Worauf ist in der ergotherapeutischen Praxis im Umgang mit Lebensmitteln und Geschirr zu achten? (Frage spezifisch nur für die Ergotherapie)",
+  "hinweis": "Die Buddy-Antwort ist allgemein (z. B. „roh und gekocht getrennt lagern“) und nennt die Temperaturen aus der Vorlesung nicht.",
+  "antwortKurz": "Lebensmittel:\n- ordnungsgemäß lagern; Kühltemperaturen: Tiefkühl –18 °C, Milchprodukte 6 °C, Wurst/Fleisch 4 °C\n- Kühlschrank wöchentlich kontrollieren und reinigen\n- nichts Abgelaufenes oder Beschädigtes verwenden; Medikamente getrennt von Lebensmitteln\n- Speisen nur mit sauberem Löffel kosten\n- Personen mit Durchfall oder Hautausschlag dürfen nicht mit Lebensmitteln arbeiten\n- Essen nur in den Pausen, außer es ist Teil der Therapie; danach Hände und Flächen reinigen\nGeschirr:\n- eigene Schneidbretter und Messer je nach Lebensmittelart; beschädigte Bretter austauschen\n- Geschirrspüler 80 °C/3 Min. oder 85 °C/1 Min., mindestens 70-°C-Programm\n- ungereinigtes Geschirr bis zur Reinigung getrennt aufbewahren",
+  "erklaerung": "Merkzahlen: –18 / 6 / 4 °C im Kühlbereich, 80/3 oder 85/1 beim Geschirrspüler.",
+  "seite": 139,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-26",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Nenn sie Problembereiche in Bezug auf Therapiematerialien",
+  "antwortKurz": "- Vielfalt der Materialien (Textil, Kunststoff, Gummi, Holz) mit unterschiedlichen Anforderungen; manches nicht hitzebeständig oder nicht wischdesinfizierbar\n- Poröse Oberflächen (Schaumstoff, Knetmasse) nehmen Keime auf, schwer zu reinigen\n- Fehlende Standardisierung der Aufbereitung\n- Zeit- und Ressourcenmangel\n- Probleme bei Hausbesuchen\n- Fehlerhafte Anwendung von Desinfektionsmitteln\n- Infektionsrisiken durch unsachgemäße Aufbereitung",
+  "erklaerung": "Hausbesuche: Transport und Lagerung schwierig, keine Desinfektionsmöglichkeit vor Ort. Fehlanwendung: Einwirkzeit nicht eingehalten, falsches Mittel oder falsche Dosierung.",
+  "seite": 141,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-27",
+  "kapitel": "5",
+  "typ": "kurz",
+  "frage": "Nennen sie mögliche Verbesserungsvorschläge zur Hygiene betreffend Therapiematerialien",
+  "antwortKurz": "- Bei Neuanschaffungen leicht desinfizierbares Material wählen\n- Praxisinternen Hygieneplan mit klaren Reinigungsintervallen erstellen\n- Personal in der richtigen Anwendung von Desinfektionsmitteln schulen\n- Reinigungs- und Desinfektionsmaßnahmen dokumentieren\n- Einmalmaterial bei schwer zu reinigenden Produkten\n- Sauberes und kontaminiertes Material bei Transport und Lagerung trennen",
+  "erklaerung": "Jeder Vorschlag passt zu einem Problem aus der Frage davor – gut, um sie gemeinsam zu lernen.",
+  "seite": 142,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-28",
+  "kapitel": "6",
+  "typ": "kurz",
+  "frage": "Nennen Sie die Wundarten und je ein Beispiel dazu",
+  "antwortKurz": "- Akute Wunden: z. B. Operationswunden, Verletzungen\n- Chronische Wunden: z. B. Ulcus cruris, Dekubitus, diabetisches Fußsyndrom\n- Spezialwunden: z. B. Verbrennungen, Tumorwunden",
+  "erklaerung": "Ulcus cruris = offenes Bein, Dekubitus = Druckgeschwür.",
+  "seite": 144,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-29",
+  "kapitel": "6",
+  "typ": "kurz",
+  "frage": "Wozu dienen Drainagen und nennen beschreiben sie die unterschiedlichen Drainagearten?",
+  "antwortKurz": "Drainagen leiten Wundexsudat ab und verhindern Flüssigkeitsansammlungen (z. B. nach Operationen, bei infizierten Wundhöhlen).\n- Passive Drainagen: nutzen die Schwerkraft\n- Aktive Drainagen (z. B. Redon): arbeiten mit Unterdruck\n- Vakuumtherapie (NPWT): kontrollierte Saugkraft, fördert die Wundheilung",
+  "erklaerung": "NPWT = Negative Pressure Wound Therapy (Unterdruck-Wundtherapie).",
+  "seite": 145,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-30",
+  "kapitel": "6",
+  "typ": "kurz",
+  "frage": "Worauf ist im Umgang mit wunden und Drainagen zu achten?",
+  "hinweis": "Die Buddys nennen nur die Anwendungshinweise; Hygiene, Vorsichtsmaßnahmen und Kommunikation stehen auf den Folien danach.",
+  "antwortKurz": "Anwendung:\n- Drainagen nicht knicken oder blockieren; Fixierung und Verband kontrollieren\n- Löst sich der Verband: Therapie abbrechen, Wundversorgung veranlassen\n- Exsudatmenge und -farbe dokumentieren; bei Geruch oder Fieber sofort Arzt\nHygiene:\n- Lagerungsflächen und Liegen desinfizieren; kontaminierte Textilien nicht wiederverwenden; Wäsche mind. 80 °C, Rein-/Schmutzwäsche getrennt\nVorsicht:\n- Keine Mobilisation bei instabiler Drainage, keine Bewegungstherapie ohne sichere Fixierung\n- Keine Druckbelastung, keine Massage oder Elektrotherapie im Wundbereich\nKommunikation:\n- Absprache mit Pflege und Arzt, Wundstatus/Drainageverlauf dokumentieren, Patient*innen aufklären",
+  "erklaerung": "CAVE: Je nach Einsatzort (Intensivstation, Onkologie, Reha) gelten zusätzlich die dortigen Hygienevorschriften.",
+  "seite": 147,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-31",
+  "kapitel": "7",
+  "typ": "kurz",
+  "frage": "Was sind Bakterien, wie vermehren Sie sich?",
+  "antwortKurz": "Bakterien sind einzellige Mikroorganismen und zählen zu den Prokaryoten: kein Zellkern, sondern ein Kernäquivalent. Sie gehören zu den ältesten Lebensformen der Erde.\nVermehrung: ungeschlechtlich durch Zweiteilung – Erbgut wird verdoppelt, es entstehen zwei identische Tochterzellen.",
+  "erklaerung": "Aufbau: Zellmembran, Zellwand aus Murein (Peptidoglykan), Zytoplasma mit Ribosomen und Nukleoid, Plasmide (können Antibiotikaresistenzen tragen), bei manchen Geißeln oder Pili.",
+  "seite": 89,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-32",
+  "kapitel": "7",
+  "typ": "kurz",
+  "frage": "Wie lassen sich Bakterien Klassifizieren?",
+  "hinweis": "Die Buddys nennen nur die Morphologie. Auf den Folien wird zusätzlich nach Stoffwechsel, Färbung, Sporen und Genetik eingeteilt.",
+  "antwortKurz": "- Morphologie (Gestalt): Kokken (kugelig, z. B. Staphylokokken in Trauben, Streptokokken in Ketten), Stäbchen (z. B. E. coli, M. tuberculosis), Spirillen/Spirochäten (schraubenförmig, z. B. Helicobacter pylori, Treponema pallidum), Mycelbildner (fadenförmig verzweigt, z. B. Actinomyces)\n- Stoffwechsel: aerob, anaerob, fakultativ anaerob\n- Färbeverhalten (Gram-Färbung): grampositiv (blau) / gramnegativ (rot)\n- Sporenbildung: widerstandsfähige Überdauerungsformen\n- Genetische Verwandtschaft (Genotyp)",
+  "erklaerung": "Sporen überstehen Hitze, Kälte und Desinfektionsmittel – darum braucht es bei Sporenbildnern sporizide Mittel bzw. Sterilisation.",
+  "seite": 94,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-33",
+  "kapitel": "7",
+  "typ": "kurz",
+  "frage": "Was bedeutet der Begriff Antibiotikaresistenz und welche häufigen Erreger kennen sie?",
+  "antwortKurz": "Antibiotikaresistenz = Fähigkeit von Bakterien, sich trotz eines oder mehrerer Antibiotika weiter zu vermehren. Natürlich vorhanden oder erworben (Mutation, horizontaler Gentransfer).\nHäufige Erreger:\n- Staphylococcus aureus → MRSA\n- Enterococcus faecium → VRE\n- E. coli, Klebsiella pneumoniae → ESBL/MRGN\n- Pseudomonas aeruginosa\n- Acinetobacter baumannii\n- (Clostridioides difficile)",
+  "erklaerung": "Gegenmaßnahmen: Antibiotic Stewardship (gezielter Einsatz), Hygienemaßnahmen, Surveillance und Meldepflicht, Forschung.",
+  "seite": 100,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-34",
+  "kapitel": "7",
+  "typ": "kurz",
+  "frage": "Wie heißt der Erreger der Tuberkulose und welche sind die häufigsten Übertragungswege?",
+  "antwortKurz": "Erreger: Mycobacterium tuberculosis\nÜbertragung:\n- Tröpfcheninfektion (vor allem)\n- Kontakt mit kontaminierten Materialien",
+  "erklaerung": "Weitere Mykobakterien: M. leprae (Lepra) und nicht-tuberkulöse Mykobakterien, die v. a. Immungeschwächte befallen.",
+  "seite": 103,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-35",
+  "kapitel": "7",
+  "typ": "kurz",
+  "frage": "Was sind Viren und wodurch unterscheiden Sie sich von Bakterien?",
+  "antwortKurz": "Viren sind keine eigenständigen Lebewesen, sondern infektiöse Partikel aus Erbgut (DNA ODER RNA), Kapsid (Proteinhülle) und bei behüllten Viren einer Lipidhülle mit Spikes.\nUnterschied zu Bakterien:\n- keine Zelle, kein eigener Stoffwechsel\n- vermehren sich nur in einer Wirtszelle (zelluläre Parasiten), Bakterien selbstständig durch Zweiteilung\n- Bakterien haben DNA, Viren entweder DNA oder RNA",
+  "erklaerung": "Folge für die Behandlung: Antibiotika wirken nicht gegen Viren – dafür gibt es Virostatika.",
+  "seite": 105,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-36",
+  "kapitel": "7",
+  "typ": "kurz",
+  "frage": "Beschreiben Sie die Vermehrung von Viren",
+  "antwortKurz": "1. Adsorption: Anheftung an Rezeptoren der Wirtszelle\n2. Penetration: Eindringen (Endozytose oder Membranfusion)\n3. Uncoating: Freisetzung des Virusgenoms\n4. Replikation: Vervielfältigung des Genoms mit zellulären Enzymen\n5. Translation: Bildung viraler Proteine\n6. Assembly: Zusammenbau neuer Viren\n7. Freisetzung: durch Zelllyse oder Knospung (behüllte Viren)",
+  "erklaerung": "Merkhilfe: Andocken – Eindringen – Auspacken – Kopieren – Proteine bauen – Zusammenbauen – Raus.",
+  "seite": 106,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-37",
+  "kapitel": "7",
+  "typ": "kurz",
+  "frage": "Beschreiben Sie die Unterschiede zwischen DNA- und RNA-Viren",
+  "antwortKurz": "DNA-Viren: Erbgut DNA, hohe Stabilität, niedrige Mutationsrate → Impfstoffentwicklung gut möglich\nRNA-Viren: Erbgut RNA, geringe Stabilität, hohe Mutationsrate (keine Korrekturmechanismen) → Impfstoffentwicklung durch Mutationen erschwert",
+  "erklaerung": "Darum muss z. B. der Grippe-Impfstoff (Influenza = RNA-Virus) jedes Jahr angepasst werden.",
+  "seite": 111,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-38",
+  "kapitel": "7",
+  "typ": "kurz",
+  "frage": "Nenne sie jeweils mindestens 2 Vertreter von DNA- und RNA-Viren",
+  "antwortKurz": "DNA-Viren: Herpes-simplex-Virus, HPV (Papillomviren), Adenoviren, Pockenvirus\nRNA-Viren: Influenza, HIV, SARS-CoV-2, Hepatitis C, Dengue",
+  "erklaerung": "Merkhilfe DNA: „Herpes, HPV, Pocken“. Influenza A hat Hämagglutinin (Andocken) und Neuraminidase (Freisetzen – Ziel von Tamiflu).",
+  "seite": 109,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-39",
+  "kapitel": "8",
+  "typ": "kurz",
+  "frage": "Welche Bedeutung haben Pilze im Gesundheitswesen?",
+  "hinweis": "Die Buddys nennen nur „Mykosen“ – die 4 Gruppen stehen auf der Folie.",
+  "antwortKurz": "Nutzen:\n- Herstellung von Medikamenten (z. B. Antibiotika wie Penicillin)\n- Biotechnologie (Enzyme, Vitamine)\nSchaden – 4 Gruppen:\n1. Mykoallergosen: Allergien auf Pilzbestandteile\n2. Mykotoxikosen: Vergiftungen durch Pilzgifte\n3. Myzetismus: akute Vergiftung durch Giftpilze\n4. Mykosen: Infektionen durch Pilze (z. B. Candida, Aspergillus)",
+  "erklaerung": "Pilze haben also eine Doppelrolle: Heilmittel und Krankheitserreger.",
+  "seite": 114,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-40",
+  "kapitel": "8",
+  "typ": "kurz",
+  "frage": "Nennen Sie die Übertragungswege für Pilzinfektionen",
+  "antwortKurz": "- Kontaktinfektion (Hautkontakt, kontaminierte Oberflächen)\n- Luftübertragung (Sporen von Schimmelpilzen)\n- Vertikal von der Mutter aufs Kind bei der Geburt (vaginale Candidose)\n- Lebensmittel (Mykotoxine in verdorbenem Getreide)",
+  "erklaerung": "Vertikal = Mutter → Kind.",
+  "seite": 115,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-41",
+  "kapitel": "8",
+  "typ": "kurz",
+  "frage": "Welche Maßnahmen sind zur Vorbeugung von Pilzinfektionen zu treffen?",
+  "antwortKurz": "- Hygienemaßnahmen (Händewaschen, Desinfektion)\n- Feuchtigkeit auf der Haut vermeiden, v. a. in Zehenzwischenräumen und Hautfalten\n- Gezielter Einsatz von Antimykotika\n- Aufklärung über Risikofaktoren (z. B. Antibiotika, Diabetes)",
+  "erklaerung": "Pilze lieben feuchte, warme Hautfalten – gutes Abtrocknen ist die einfachste Vorbeugung.",
+  "seite": 116,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-42",
+  "kapitel": "8",
+  "typ": "kurz",
+  "frage": "Was versteht man unter Prionen und welche Erkrankungen verursachen Sie?",
+  "hinweis": "Auf der Folie steht „BSE – Bovine spongiforme Enzephalitis“; korrekt heißt es Enzephalopathie. Bei den Buddys ist „Spongiforme Enzephalitis“ fälschlich als eigene Krankheit aufgezählt.",
+  "antwortKurz": "Prionen sind fehlgefaltete Proteine, die andere Proteine gleicher Art zur Fehlfaltung anregen. Sie enthalten keine DNA oder RNA, sind aber infektiös.\nSie verursachen transmissible spongiforme Enzephalopathien (TSE) – tödliche neurodegenerative Erkrankungen:\n- Creutzfeldt-Jakob-Krankheit (CJK)\n- Variante CJK (vCJK), BSE (bovine spongiforme Enzephalopathie, „Rinderwahn“)",
+  "erklaerung": "Prionen widerstehen normaler Desinfektion und Sterilisation – Risiko v. a. bei Neurochirurgie, Augen-OPs und Transplantationen.",
+  "seite": 117,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-43",
+  "kapitel": "8",
+  "typ": "kurz",
+  "frage": "Welche Übertragungswege sind bei Prionenerkrankungen möglich?",
+  "antwortKurz": "- Kontakt mit infiziertem Nervengewebe (Gehirn, Rückenmark)\n- Nicht ausreichend sterilisierte chirurgische Instrumente\n- Bluttransfusionen (selten, aber dokumentiert)\n- Verzehr von infiziertem Fleisch (BSE-Rindfleisch → vCJK)\n- Gewebe- oder Organtransplantationen",
+  "erklaerung": "Alle Wege haben mit Nervengewebe, Blut oder Gewebe zu tun – nicht mit Tröpfchen oder Hautkontakt.",
+  "seite": 118,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-44",
+  "kapitel": "8",
+  "typ": "kurz",
+  "frage": "Nennen Sie die Präventionsmaßnahmen zur Übertragung von Prionenerkrankungen",
+  "antwortKurz": "- Einweginstrumente verwenden, wenn möglich\n- Spezielle Sterilisationsverfahren für möglicherweise kontaminierte Instrumente (z. B. verlängerte Autoklavierung bei 134 °C, NaOH-Behandlung)\n- Chirurgische Instrumente dokumentieren und rückverfolgen\n- Risikopersonen von Blut- und Gewebespenden ausschließen\n- Instrumente bei Risikopatient*innen nicht mehrfach verwenden",
+  "erklaerung": "Grund: Normale Sterilisation reicht bei Prionen nicht aus.",
+  "seite": 120,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-45",
+  "kapitel": "8",
+  "typ": "kurz",
+  "frage": "Nennen Sie die unterschiedlichen Erreger von Parasiteninfektionen und geben Sie Beispiele dazu an",
+  "hinweis": "Die Buddys teilen in Protozoen, Ektoparasiten und „Endoparasiten“ ein. In der Vorlesung heißt die dritte Gruppe „Würmer (Helminthen)“ – Protozoen sind übrigens auch Endoparasiten.",
+  "antwortKurz": "- Protozoen: einzellig, leben im Wirt – z. B. Giardia, Entamoeba histolytica, Plasmodium (Malaria), Toxoplasma gondii\n- Würmer (Helminthen): mehrzellig mit inneren Organen, leben im Wirt – z. B. Fadenwürmer (Hakenwürmer), Bandwürmer, Saugwürmer\n- Ektoparasiten: leben auf oder in der Haut – z. B. Läuse, Zecken, Milben, Flöhe",
+  "erklaerung": "Merkhilfe: Einzeller – Würmer – Hautbewohner.",
+  "seite": 121,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-46",
+  "kapitel": "8",
+  "typ": "kurz",
+  "frage": "Nenne Sie mögliche Infektionswege bei Parasiteninfektionen und beschreiben Sie diese kurz",
+  "antwortKurz": "- Oral: über kontaminierte Nahrung, Wasser oder Hände\n- Perkutan: Eindringen über die Haut (z. B. Larven im Boden)\n- Vektoren: Übertragung durch Insekten (Mücken, Zecken)\n- Kontakt: Hautkontakt mit kontaminierten Oberflächen oder Tieren",
+  "erklaerung": "Risikogebiete: tropische und subtropische Regionen mit schlechter Wasserhygiene und Sanitäranlagen; relevant auch für Reisende und Immungeschwächte.",
+  "seite": 122,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-47",
+  "kapitel": "8",
+  "typ": "kurz",
+  "frage": "Welche klinische Bedeutung haben Parasiteninfektionen und wie gestaltet sich grundsätzlich die Behandlung und Prävention?",
+  "antwortKurz": "Klinische Bedeutung:\n- können verschiedene Organsysteme befallen\n- Symptome von mild (Durchfall) bis schwer (neurologische Schäden, Organversagen)\n- Diagnose über Blut-, Stuhl-, Urin-, Sputum- oder Gewebeproben\nBehandlung: meist medikamentös (Antiprotozoika, Anthelminthika)\nPrävention:\n- für Reisende „Garen, kochen, schälen oder vergessen“\n- Händehygiene, Trinkwasserhygiene, kein rohes Fleisch\n- sanitäre Infrastruktur ist entscheidend",
+  "erklaerung": "„Cook it, boil it, peel it or forget it“ – die klassische Reiseregel.",
+  "seite": 123,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-48",
+  "kapitel": "8",
+  "typ": "kurz",
+  "frage": "Was sind Helminthen und welche unterschiedlichen Vertreter kennen Sie?",
+  "antwortKurz": "Helminthen = parasitische Würmer, die im oder auf dem Wirt leben und sich von dessen Körpersubstanzen ernähren; oft komplexer Lebenszyklus (Ei, Larve, Adultform) mit Zwischen- und Endwirt.\n- Saugwürmer (Trematoden): flach, blattförmig – Leberegel (Fasciola hepatica), Schistosoma\n- Bandwürmer (Cestoden): flach, bandartig mit Kopf (Scolex) und Gliedern – Rinder-, Schweine-, Fuchsbandwurm\n- Fadenwürmer (Nematoden): rund, nicht segmentiert – Spulwurm, Madenwurm, Hakenwurm",
+  "erklaerung": "Infektionswege: oral-fäkal (Spul-, Bandwurm), perkutan (Hakenwurm), Vektor (Filariose), Autoinfektion (Madenwurm). Bandwürmer können Zysten in Organen bilden.",
+  "seite": 127,
+  "prio": "hoch"
+ },
+ {
+  "id": "hyg-49",
+  "kapitel": "8",
+  "typ": "kurz",
+  "frage": "Wie gestalten sich die Therapie und Prävention bei einer Helmintheninfektion?",
+  "hinweis": "Die Buddys nennen zusätzlich Mebendazol/Albendazol, Operation bei Zysten und „keine Fäkalien als Dünger“ – fachlich richtig, aber nicht in der Vorlesung.",
+  "antwortKurz": "Therapie:\n- Anthelminthika je nach Wurmart\n- in der Schwangerschaft meist ab dem 2. Trimenon, wenn klinisch notwendig\nPrävention:\n- Händehygiene\n- Lebensmittel waschen und kochen\n- in Endemiegebieten Schuhe tragen (gegen Eindringen durch die Haut)\n- Entwurmungskampagnen in Risikogebieten",
+  "erklaerung": "Diagnostik: Stuhl auf Wurmeier, Serologie (z. B. Echinokokkose), Ultraschall/MRT bei Organbefall, Klebestreifen am After bei Madenwurm.",
+  "seite": 131,
+  "prio": "hoch"
+ }
+]
